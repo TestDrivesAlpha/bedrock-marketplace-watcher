@@ -53,13 +53,13 @@
       "price": 5999,
       "stock": "listed",
       "lowest": 5999,
-      "observed_at": "2026-11-29T19:32:49+00:00"
+      "observed_at": "2026-11-30T01:38:49+00:00"
     },
     "pokemon-violet|DE|EUR|physical|new": {
       "price": 4494,
       "stock": "listed",
       "lowest": 4399,
-      "observed_at": "2026-11-29T19:32:49+00:00"
+      "observed_at": "2026-11-30T01:38:49+00:00"
     },
     "pokemon-violet|DE|EUR|physical|used": {
       "price": 4047,
