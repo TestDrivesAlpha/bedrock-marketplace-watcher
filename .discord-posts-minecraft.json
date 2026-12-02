@@ -3047,6 +3047,24 @@
       ],
       "purpose": "alert",
       "replacement_ids": []
+    },
+    "1577633372405108873": {
+      "message_id": "1577633372405108873",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-02T10:31:08.441Z",
+      "items": [
+        {
+          "key": "2ab2934b-d07e-4e92-8592-a5704fd1adbb",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "9c7f8e8c-26e5-406a-b5d6-ac128d5678ac",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
     }
   },
   "version": 1
