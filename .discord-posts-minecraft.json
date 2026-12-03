@@ -3065,6 +3065,20 @@
       ],
       "purpose": "alert",
       "replacement_ids": []
+    },
+    "1578031454984609826": {
+      "message_id": "1578031454984609826",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-03T12:53:21.055Z",
+      "items": [
+        {
+          "key": "dee98a51-8b45-4c30-9412-72e93bb25eb8",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
     }
   },
   "version": 1
