@@ -5,79 +5,79 @@
       "price": 5999,
       "stock": "listed",
       "lowest": 5999,
-      "observed_at": "2026-12-04T10:25:17+00:00"
+      "observed_at": "2026-12-04T19:25:56+00:00"
     },
     "pokemon-sword|DE|EUR|physical|new": {
       "price": 4999,
       "stock": "listed",
       "lowest": 4056,
-      "observed_at": "2026-12-04T10:25:17+00:00"
+      "observed_at": "2026-12-04T19:25:56+00:00"
     },
     "pokemon-sword|DE|EUR|physical|used": {
-      "price": 4001,
+      "price": 4396,
       "stock": "listed",
       "lowest": 2807,
-      "observed_at": "2026-12-04T10:25:17+00:00"
+      "observed_at": "2026-12-04T19:25:56+00:00"
     },
     "pokemon-sword|US|USD|digital|new": {
       "price": 5999,
       "stock": "listed",
       "lowest": 5999,
-      "observed_at": "2026-12-04T10:25:17+00:00"
+      "observed_at": "2026-12-04T19:25:56+00:00"
     },
     "pokemon-sword|US|USD|physical|new": {
       "price": 5837,
       "stock": "listed",
       "lowest": 5199,
-      "observed_at": "2026-12-04T10:25:17+00:00"
+      "observed_at": "2026-12-04T19:25:56+00:00"
     },
     "pokemon-sword|US|USD|physical|used": {
       "price": 4465,
       "stock": "listed",
       "lowest": 3400,
-      "observed_at": "2026-12-04T10:25:17+00:00"
+      "observed_at": "2026-12-04T19:25:56+00:00"
     },
     "pokemon-violet-the-hidden-treasure-of-area-zero|DE|EUR|digital|new": {
       "price": 3499,
       "stock": "listed",
       "lowest": 3499,
-      "observed_at": "2026-12-04T10:25:17+00:00"
+      "observed_at": "2026-12-04T19:25:56+00:00"
     },
     "pokemon-violet-the-hidden-treasure-of-area-zero|US|USD|digital|new": {
       "price": 3499,
       "stock": "listed",
       "lowest": 3499,
-      "observed_at": "2026-12-04T10:25:17+00:00"
+      "observed_at": "2026-12-04T19:25:56+00:00"
     },
     "pokemon-violet|DE|EUR|digital|new": {
       "price": 5999,
       "stock": "listed",
       "lowest": 5999,
-      "observed_at": "2026-12-04T10:25:17+00:00"
+      "observed_at": "2026-12-04T19:25:56+00:00"
     },
     "pokemon-violet|DE|EUR|physical|new": {
-      "price": 4799,
+      "price": 4588,
       "stock": "listed",
       "lowest": 4399,
-      "observed_at": "2026-12-04T10:25:17+00:00"
+      "observed_at": "2026-12-04T19:25:56+00:00"
     },
     "pokemon-violet|DE|EUR|physical|used": {
-      "price": 3978,
+      "price": 4222,
       "stock": "listed",
       "lowest": 3198,
-      "observed_at": "2026-12-04T10:25:17+00:00"
+      "observed_at": "2026-12-04T19:25:56+00:00"
     },
     "pokemon-violet|US|USD|digital|new": {
       "price": 5699,
       "stock": "listed",
       "lowest": 3499,
-      "observed_at": "2026-12-04T10:25:17+00:00"
+      "observed_at": "2026-12-04T19:25:56+00:00"
     },
     "pokemon-violet|US|USD|physical|new": {
       "price": 5699,
       "stock": "listed",
       "lowest": 4499,
-      "observed_at": "2026-12-04T10:25:17+00:00"
+      "observed_at": "2026-12-04T19:25:56+00:00"
     },
     "pokemon-violet|US|USD|physical|used": {
       "price": 4795,
@@ -89,13 +89,13 @@
       "price": 2999,
       "stock": "listed",
       "lowest": 2999,
-      "observed_at": "2026-12-04T10:25:17+00:00"
+      "observed_at": "2026-12-04T19:25:56+00:00"
     },
     "pokmon-sword-expansion-pass|US|USD|digital|new": {
       "price": 2999,
       "stock": "listed",
       "lowest": 2999,
-      "observed_at": "2026-12-04T10:25:17+00:00"
+      "observed_at": "2026-12-04T19:25:56+00:00"
     }
   },
   "pending": []
