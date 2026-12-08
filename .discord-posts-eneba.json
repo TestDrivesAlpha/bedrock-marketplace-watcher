@@ -1402,6 +1402,19 @@
       "message_id": "1579818635256528918",
       "purpose": "alert",
       "replacement_ids": []
+    },
+    "1579990212917075989": {
+      "channel_id": "1561193661645987920",
+      "created_at": "2026-12-08T22:36:55.934158Z",
+      "items": [
+        {
+          "key": "offer:xbox-minecraft-minecoins-pack-330-coins-key-global|EUR|US",
+          "scope": "eneba-minecoins:US:EUR"
+        }
+      ],
+      "message_id": "1579990212917075989",
+      "purpose": "alert",
+      "replacement_ids": []
     }
   },
   "version": 1

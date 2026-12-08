@@ -8,40 +8,40 @@
       "at": "2026-11-03T03:42:09.805606+00:00"
     },
     "xbox-minecraft-minecoins-pack-1720-coins-xbox-one-xbox-live-key-global|EUR|US": {
-      "price_minor": 816,
+      "price_minor": 820,
       "currency": "EUR",
       "source_country": "US",
-      "at": "2026-12-08T11:15:09.498183+00:00"
+      "at": "2026-12-08T22:36:55.934158+00:00"
     },
     "xbox-minecraft-minecoins-pack-3500-coins-xbox-one-xbox-live-key-global|EUR|US": {
       "price_minor": 1620,
       "currency": "EUR",
       "source_country": "US",
-      "at": "2026-12-08T11:15:09.498183+00:00"
+      "at": "2026-12-08T22:36:55.934158+00:00"
     },
     "xbox-minecraft-minecoins-pack-8800-coins-key-global|EUR|US": {
       "price_minor": 4083,
       "currency": "EUR",
       "source_country": "US",
-      "at": "2026-12-08T11:15:09.498183+00:00"
+      "at": "2026-12-08T22:36:55.934158+00:00"
     },
     "xbox-minecraft-minecoins-pack-330-coins-key-global|EUR|US": {
-      "price_minor": 222,
+      "price_minor": 188,
       "currency": "EUR",
       "source_country": "US",
-      "at": "2026-12-08T11:15:09.498183+00:00"
+      "at": "2026-12-08T22:36:55.934158+00:00"
     },
     "xbox-minecraft-minecoins-pack-1720-coins-key-global|EUR|US": {
       "price_minor": 800,
       "currency": "EUR",
       "source_country": "US",
-      "at": "2026-12-08T11:15:09.498183+00:00"
+      "at": "2026-12-08T22:36:55.934158+00:00"
     },
     "xbox-minecraft-minecoins-pack-3500-coins-key-global|EUR|US": {
       "price_minor": 1614,
       "currency": "EUR",
       "source_country": "US",
-      "at": "2026-12-08T11:15:09.498183+00:00"
+      "at": "2026-12-08T22:36:55.934158+00:00"
     },
     "xbox-minecraft-minecoins-pack-330-coins-xbox-live-key-global|EUR|MX": {
       "price_minor": 249,
@@ -89,7 +89,7 @@
       "price_minor": 2218,
       "currency": "EUR",
       "source_country": "US",
-      "at": "2026-12-08T11:15:09.498183+00:00"
+      "at": "2026-12-08T22:36:55.934158+00:00"
     },
     "xbox-minecraft-minecoins-pack-1000-coins-xbox-one-xbox-live-key-global|EUR|CA": {
       "price_minor": 2258,
@@ -265,7 +265,8 @@
     "drop:xbox-minecraft-minecoins-pack-1000-coins-xbox-one-xbox-live-key-global:US:2624:2218:2026-11-29T02:36:54.952906+00:00": "2026-12-05T02:03:38.890187+00:00",
     "drop:xbox-minecraft-minecoins-pack-330-coins-key-global:US:198:196:2026-12-05T11:09:10.950106+00:00": "2026-12-05T19:29:06.097704+00:00",
     "drop:xbox-minecraft-minecoins-pack-330-coins-key-global:US:196:179:2026-12-05T19:29:06.097704+00:00": "2026-12-06T01:13:03.279939+00:00",
-    "drop:xbox-minecraft-minecoins-pack-330-coins-key-global:US:228:222:2026-12-08T00:01:17.795631+00:00": "2026-12-08T11:15:09.498183+00:00"
+    "drop:xbox-minecraft-minecoins-pack-330-coins-key-global:US:228:222:2026-12-08T00:01:17.795631+00:00": "2026-12-08T11:15:09.498183+00:00",
+    "drop:xbox-minecraft-minecoins-pack-330-coins-key-global:US:222:188:2026-12-08T11:15:09.498183+00:00": "2026-12-08T22:36:55.934158+00:00"
   },
   "campaigns": {
     "d070fe8f4f157091fd8cf353": "2026-10-18T01:24:41.808950+00:00",
