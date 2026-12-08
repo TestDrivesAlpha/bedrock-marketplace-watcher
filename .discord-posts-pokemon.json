@@ -1983,6 +1983,19 @@
       "message_id": "1579818716366114962",
       "purpose": "alert",
       "replacement_ids": []
+    },
+    "1579990281338757142": {
+      "channel_id": "1561193740993822740",
+      "created_at": "2026-12-08T22:37:15Z",
+      "items": [
+        {
+          "key": "pokemon-violet|DE|EUR|physical|used",
+          "scope": "deku/pokemon-violet/DE"
+        }
+      ],
+      "message_id": "1579990281338757142",
+      "purpose": "alert",
+      "replacement_ids": []
     }
   },
   "version": 1
