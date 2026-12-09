@@ -2009,6 +2009,44 @@
       "message_id": "1580119388961513613",
       "purpose": "alert",
       "replacement_ids": []
+    },
+    "1580354705798733938": {
+      "channel_id": "1561193740993822740",
+      "created_at": "2026-12-09T22:45:23Z",
+      "items": [
+        {
+          "key": "pokemon-sword|DE|EUR|physical|used",
+          "scope": "deku/pokemon-sword/DE"
+        },
+        {
+          "key": "pokemon-sword|US|USD|physical|new",
+          "scope": "deku/pokemon-sword/US"
+        },
+        {
+          "key": "pokemon-sword|US|USD|physical|used",
+          "scope": "deku/pokemon-sword/US"
+        },
+        {
+          "key": "pokemon-violet|DE|EUR|physical|used",
+          "scope": "deku/pokemon-violet/DE"
+        }
+      ],
+      "message_id": "1580354705798733938",
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1580354707162140713": {
+      "channel_id": "1561193740993822740",
+      "created_at": "2026-12-09T22:45:23Z",
+      "items": [
+        {
+          "key": "pokemon-violet|US|USD|physical|new",
+          "scope": "deku/pokemon-violet/US"
+        }
+      ],
+      "message_id": "1580354707162140713",
+      "purpose": "alert",
+      "replacement_ids": []
     }
   },
   "version": 1
