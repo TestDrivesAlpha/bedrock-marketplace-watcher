@@ -2099,6 +2099,19 @@
       "message_id": "1581073883077812378",
       "purpose": "alert",
       "replacement_ids": []
+    },
+    "1581279061584511078": {
+      "channel_id": "1561193740993822740",
+      "created_at": "2026-12-12T11:58:26Z",
+      "items": [
+        {
+          "key": "pokemon-sword|DE|EUR|physical|used",
+          "scope": "deku/pokemon-sword/DE"
+        }
+      ],
+      "message_id": "1581279061584511078",
+      "purpose": "alert",
+      "replacement_ids": []
     }
   },
   "version": 1
