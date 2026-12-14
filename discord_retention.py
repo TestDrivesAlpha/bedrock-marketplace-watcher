@@ -98,8 +98,6 @@ def load_journal(path):
         raise RetentionError("Delivery journal could not be read; no cleanup was performed.") from None
     if not isinstance(journal, dict) or journal.get("version") != VERSION or not isinstance(journal.get("messages"), dict):
         raise RetentionError("Unsupported delivery journal; no cleanup was performed.")
-    if "legacy_webhook_id" in journal:
-        _id(journal["legacy_webhook_id"])
     for message_id, message in journal["messages"].items():
         if not isinstance(message, dict) or _id(message_id) != _id(message.get("message_id")):
             raise RetentionError("Invalid delivery journal message.")
@@ -291,7 +289,7 @@ def _ack(value, expected_channel, expected_message=None, webhook_id=None, requir
     return result
 
 
-def run_retention(destination, journal_path, snapshot_path, webhook_url=None, dry_run=False, now=None, request=None, legacy_webhook_url=None):
+def run_retention(destination, journal_path, snapshot_path, webhook_url=None, dry_run=False, now=None, request=None):
     """Refresh/delete aged acknowledged alerts; return safe counters and diagnostics.
 
     Source errors leave the original post and journal intact. Replacement ACKs are
@@ -327,47 +325,22 @@ def run_retention(destination, journal_path, snapshot_path, webhook_url=None, dr
         if (status != 200 or not isinstance(identity, dict) or _id(identity.get("id")) != webhook_id):
             raise RetentionError("Discord webhook identity could not be verified.")
         channel_id = _id(identity.get("channel_id"))
-        routes = {webhook_id: base}
-        verified = {webhook_id}
-        legacy_value = legacy_webhook_url or os.environ.get("DISCORD_LEGACY_WEBHOOK_URL")
-        legacy_id = journal.get("legacy_webhook_id")
-        original_value = os.environ.get("DISCORD_ORIGINAL_WEBHOOK_ID", "").strip()
-        original_id = _id(original_value) if original_value else None
-        if legacy_value:
-            legacy_base, supplied_legacy_id = _webhook(legacy_value)
-            if supplied_legacy_id == webhook_id and supplied_legacy_id != original_id:
-                raise RetentionError("Replacement and legacy webhooks must have different identities.")
-            if legacy_id and legacy_id != supplied_legacy_id:
-                raise RetentionError("Legacy webhook differs from the recorded migration origin; cleanup was deferred.")
-            if original_id and supplied_legacy_id != original_id:
-                raise RetentionError("Legacy webhook differs from the configured original identity; cleanup was deferred.")
-            legacy_id = supplied_legacy_id
-            routes[legacy_id] = legacy_base
         strict_origin = destination in ("steam", "minecraft")
     except (RetentionError, ValueError, OverflowError) as error:
         summary["errors"].append(str(error) if isinstance(error, RetentionError) else "Invalid retention configuration.")
         return summary
 
     def origin_for(record):
-        origin = record.get("webhook_id") or legacy_id or original_id
+        origin = record.get("webhook_id")
         if not origin:
             if strict_origin:
-                raise RetentionError("An older alert has no recorded origin; its legacy webhook credential is required.")
+                raise RetentionError("A recorded alert has no webhook origin; that alert was left intact.")
             origin = webhook_id  # Existing single-webhook Eneba/Pokemon journals remain compatible.
-        if origin not in routes:
-            raise RetentionError("The credential for a recorded alert's webhook is unavailable; that alert was left intact.")
+        if origin != webhook_id:
+            raise RetentionError("A recorded alert belongs to a different webhook; that alert was left intact.")
         if record["channel_id"] != channel_id:
             raise RetentionError("Webhook channel differs from a recorded alert; that alert was left intact.")
-        if origin not in verified:
-            status, found = send("GET", routes[origin])
-            if (status != 200 or not isinstance(found, dict)
-                    or _id(found.get("id")) != origin or _id(found.get("channel_id")) != channel_id):
-                raise RetentionError("Legacy webhook identity or channel could not be verified; old alerts were left intact.")
-            verified.add(origin)
-            if journal.get("legacy_webhook_id") is None:
-                journal["legacy_webhook_id"] = origin
-                _atomic_json(journal_path, journal)
-        return routes[origin], origin
+        return base, origin
 
     for old in sorted(aged, key=lambda value: (_time(value["created_at"]), int(value["message_id"]))):
         try:
