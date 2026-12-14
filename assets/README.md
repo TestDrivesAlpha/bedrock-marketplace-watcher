@@ -7,4 +7,4 @@ These are the active channel identity assets for the personal Discord sale track
 - Eneba: `eneba-avatar.png` and `eneba-banner.png`
 - Pokémon: `pokemon-avatar.png` and `pokemon-banner.png`
 
-The Minecraft avatar is a square crop of the supplied full artwork with its original Minecraft scenery retained; it is not a transparent cutout. The Minecraft banner is the supplied full “Minecraft Sales” artwork.
+The Minecraft avatar is the supplied no-text scene cropped to a centered square around the heroine so the visible character fills the avatar; it keeps the supplied Minecraft scenery and is not a transparent cutout. The Minecraft banner is the supplied full “Minecraft Sales” artwork.
