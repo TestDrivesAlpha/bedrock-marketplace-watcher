@@ -114,12 +114,13 @@ Discord channel acknowledgement. Logs contain only the returned message/channel
 IDs on success. This test does not change price or notification history.
 
 To publish a channel's artwork, select its destination in the same test workflow
-and set `send_banner=true`. It checks the webhook's channel, saves only its avatar,
-then sends one channel-header embed with the matching banner and purpose text,
-using the public PNG files in `assets/`. Supply `expected_channel_id` to check the
-destination before any avatar change. The default `send_banner=false` keeps the
-compact routing test. Pin the artwork header in Discord after posting, then
-request a fresh price overview when needed.
+and set `send_banner=true`. It checks the webhook's channel, saves the matching
+avatar, then sends one channel-header embed with the matching banner as a direct
+Discord PNG attachment and the purpose text. Direct attachment avoids the lower
+quality media-proxy path used for remote GitHub image URLs. Supply
+`expected_channel_id` to check the destination before any avatar change. The
+default `send_banner=false` keeps the compact routing test. Pin the artwork header
+in Discord after posting, then request a fresh price overview when needed.
 
 Run the offline tests from the repository root:
 

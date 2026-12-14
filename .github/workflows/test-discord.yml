@@ -49,6 +49,7 @@ jobs:
           import json
           import os
           import re
+          import uuid
           from urllib.error import HTTPError, URLError
           from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
           from urllib.request import Request, urlopen
@@ -65,6 +66,32 @@ jobs:
               "Eneba": ("eneba", "ENEBA SALES", "Featured Eneba campaigns and Minecoin prepaid-code listings, with activation countries, storefront references and checkout fees shown separately.", 0xF08A34),
               "Pokemon": ("pokemon", "POKÉMON SALES", "Pokémon Sword, Pokémon Violet and their matching DLC: observed prices, format, condition, regional availability and source links.", 0x7B45BB),
           }
+
+          def fetch_png(url, label):
+              request = Request(url, headers={"User-Agent": "Discord-Destination-Verification/1.0"})
+              with urlopen(request, timeout=30) as response:
+                  if response.status != 200:
+                      raise SystemExit(label + " download did not return HTTP 200; artwork was not changed.")
+                  value = response.read(8_000_001)
+              if len(value) >= 8_000_000 or not value.startswith(b"\x89PNG\r\n\x1a\n"):
+                  raise SystemExit(label + " must be a PNG smaller than 8 MB; artwork was not changed.")
+              return value
+
+          def multipart_body(payload, filename, content):
+              boundary = "----DiscordArtwork" + uuid.uuid4().hex
+              encoded = []
+              encoded.append((
+                  f"--{boundary}\r\n"
+                  'Content-Disposition: form-data; name="payload_json"\r\n\r\n'
+                  + json.dumps(payload, separators=(",", ":")) + "\r\n"
+              ).encode("utf-8"))
+              encoded.append((
+                  f"--{boundary}\r\n"
+                  f'Content-Disposition: form-data; name="files[0]"; filename="{filename}"\r\n'
+                  "Content-Type: image/png\r\n\r\n"
+              ).encode("utf-8"))
+              encoded.extend((content, b"\r\n", f"--{boundary}--\r\n".encode("ascii")))
+              return "multipart/form-data; boundary=" + boundary, b"".join(encoded)
           destination = os.environ["DISCORD_DESTINATION"]
           if destination not in usernames:
               raise SystemExit("Unsupported Discord verification destination.")
@@ -109,14 +136,9 @@ jobs:
               if send_banner:
                   slug, title, purpose, color = artwork[destination]
                   assets = "https://raw.githubusercontent.com/TestDrivesAlpha/bedrock-marketplace-watcher/main/assets/"
-                  avatar_url = assets + slug + "-avatar.png"
-                  avatar_request = Request(avatar_url, headers={"User-Agent": "Discord-Destination-Verification/1.0"})
-                  with urlopen(avatar_request, timeout=30) as response:
-                      if response.status != 200:
-                          raise SystemExit("Avatar asset download did not return HTTP 200; artwork was not changed.")
-                      avatar = response.read(8_000_001)
-                  if len(avatar) >= 8_000_000 or not avatar.startswith(b"\x89PNG\r\n\x1a\n"):
-                      raise SystemExit("Avatar asset must be a PNG smaller than 8 MB; artwork was not changed.")
+                  avatar = fetch_png(assets + slug + "-avatar.png", "Avatar asset")
+                  banner = fetch_png(assets + slug + "-banner.png", "Banner asset")
+                  banner_filename = slug + "-banner.png"
                   update = {"name": usernames[destination], "avatar": "data:image/png;base64," + base64.b64encode(avatar).decode("ascii")}
                   update_request = Request(control_url, data=json.dumps(update).encode("utf-8"), method="PATCH",
                                            headers={"Content-Type": "application/json", "User-Agent": "Discord-Destination-Verification/1.0"})
@@ -132,11 +154,10 @@ jobs:
                   identity = updated
                   payload.update({
                       "content": "**Channel header — " + title + "**",
-                      "avatar_url": avatar_url,
                       "embeds": [{
                           "title": title,
                           "description": purpose,
-                          "image": {"url": assets + slug + "-banner.png"},
+                          "image": {"url": "attachment://" + banner_filename},
                           "color": color,
                       }],
                   })
@@ -147,8 +168,12 @@ jobs:
                   payload.pop("avatar_url", None)
                   if not send_banner:
                       payload["content"] = "**Saved webhook profile verification**\nDestination: **" + destination + "**. This message uses the saved webhook name and avatar without overrides."
-              request = Request(url, data=json.dumps(payload).encode("utf-8"), method="POST",
-                                headers={"Content-Type": "application/json", "User-Agent": "Discord-Destination-Verification/1.0"})
+              if send_banner:
+                  content_type, body = multipart_body(payload, banner_filename, banner)
+              else:
+                  content_type, body = "application/json", json.dumps(payload).encode("utf-8")
+              request = Request(url, data=body, method="POST",
+                                headers={"Content-Type": content_type, "User-Agent": "Discord-Destination-Verification/1.0"})
               with urlopen(request, timeout=30) as response:
                   if response.status != 200:
                       raise SystemExit("Discord destination verification did not return HTTP 200.")
