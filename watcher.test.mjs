@@ -75,7 +75,7 @@ test("missing product artwork uses a labeled watcher thumbnail in alerts and ref
   const current = await plan(data, blank(), { metadata: async () => ({ ...official, image: null }) });
   const embed = current.units[0].embed;
   assert.equal(Object.hasOwn(embed, "image"), false);
-  assert.equal(embed.thumbnail.url, "https://raw.githubusercontent.com/TestDrivesAlpha/bedrock-marketplace-watcher/main/assets/alex-marketplace-v2-avatar.png");
+  assert.equal(embed.thumbnail.url, "https://raw.githubusercontent.com/TestDrivesAlpha/bedrock-marketplace-watcher/main/assets/minecraft-sales-avatar.png");
   assert.match(embed.footer.text, /Watcher artwork; product image unavailable/);
   assert.equal(embed.title, "Skeleton Party");
   assert.equal(embed.url, PRODUCT_URL);
