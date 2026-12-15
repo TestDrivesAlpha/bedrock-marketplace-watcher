@@ -1,21 +1,5 @@
 {
   "messages": {
-    "1561652502410043464": {
-      "archive_sha256": "0cac81c0f0c8096d73656fc3dd5e78d2eacc9168658a25e25cd2c494a61ac5dd",
-      "archived_from": "1560340113769103411",
-      "channel_id": "1557423972633808996",
-      "created_at": "2026-10-15T17:14:32.840000Z",
-      "items": [
-        {
-          "key": "af73acc8-ae5b-4521-87b4-d95afd337869",
-          "scope": "minecraft:catalog"
-        }
-      ],
-      "message_id": "1561652502410043464",
-      "purpose": "alert",
-      "replacement_ids": [],
-      "webhook_id": "1561627676526247938"
-    },
     "1561652504792670221": {
       "archive_sha256": "65dd66a724bfb4e471e968d655d6c6a5c6a44cb16f5b96e45a4b242c4b17d502",
       "archived_from": "1561039288831836292",
@@ -33,9 +17,7 @@
       "webhook_id": "1561627676526247938"
     },
     "1574887473958363137": {
-      "message_id": "1574887473958363137",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-24T20:39:45.041Z",
       "items": [
         {
@@ -71,13 +53,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1574887473958363137",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281666791055540": {
-      "message_id": "1575281666791055540",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -113,13 +95,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281666791055540",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281667978035289": {
-      "message_id": "1575281667978035289",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -159,13 +141,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281667978035289",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281673116057704": {
-      "message_id": "1575281673116057704",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -201,13 +183,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281673116057704",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281674848305301": {
-      "message_id": "1575281674848305301",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -243,13 +225,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281674848305301",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281675833704559": {
-      "message_id": "1575281675833704559",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -285,13 +267,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281675833704559",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281679176573077": {
-      "message_id": "1575281679176573077",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -327,13 +309,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281679176573077",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281680141393920": {
-      "message_id": "1575281680141393920",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -369,13 +351,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281680141393920",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281681261133863": {
-      "message_id": "1575281681261133863",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -411,13 +393,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281681261133863",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281682649456658": {
-      "message_id": "1575281682649456658",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -453,13 +435,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281682649456658",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281684197154855": {
-      "message_id": "1575281684197154855",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -495,13 +477,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281684197154855",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281685455442009": {
-      "message_id": "1575281685455442009",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -537,13 +519,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281685455442009",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281686437167284": {
-      "message_id": "1575281686437167284",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -579,13 +561,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281686437167284",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281687569633428": {
-      "message_id": "1575281687569633428",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -617,13 +599,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281687569633428",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281688588722277": {
-      "message_id": "1575281688588722277",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -655,13 +637,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281688588722277",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281689515659342": {
-      "message_id": "1575281689515659342",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -693,13 +675,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281689515659342",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281690643923024": {
-      "message_id": "1575281690643923024",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -731,13 +713,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281690643923024",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281691822657605": {
-      "message_id": "1575281691822657605",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -769,13 +751,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281691822657605",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281693101916378": {
-      "message_id": "1575281693101916378",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -807,13 +789,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281693101916378",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281694175531225": {
-      "message_id": "1575281694175531225",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -845,13 +827,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281694175531225",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281696906027097": {
-      "message_id": "1575281696906027097",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -887,13 +869,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281696906027097",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281697811861674": {
-      "message_id": "1575281697811861674",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -929,13 +911,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281697811861674",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281699346980953": {
-      "message_id": "1575281699346980953",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -971,13 +953,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281699346980953",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281700785881166": {
-      "message_id": "1575281700785881166",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1013,13 +995,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281700785881166",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281703579291666": {
-      "message_id": "1575281703579291666",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1055,13 +1037,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281703579291666",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281704539783257": {
-      "message_id": "1575281704539783257",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1097,13 +1079,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281704539783257",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281705491763228": {
-      "message_id": "1575281705491763228",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1139,13 +1121,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281705491763228",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281708335366212": {
-      "message_id": "1575281708335366212",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1181,13 +1163,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281708335366212",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281709661028391": {
-      "message_id": "1575281709661028391",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1223,13 +1205,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281709661028391",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281712462700582": {
-      "message_id": "1575281712462700582",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1265,13 +1247,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281712462700582",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281713527918790": {
-      "message_id": "1575281713527918790",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1307,13 +1289,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281713527918790",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281718364078170": {
-      "message_id": "1575281718364078170",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1349,13 +1331,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281718364078170",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281719781621829": {
-      "message_id": "1575281719781621829",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1391,13 +1373,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281719781621829",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281721195241601": {
-      "message_id": "1575281721195241601",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1433,13 +1415,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281721195241601",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281722143146222": {
-      "message_id": "1575281722143146222",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1475,13 +1457,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281722143146222",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281723032346783": {
-      "message_id": "1575281723032346783",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1517,13 +1499,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281723032346783",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281724550807572": {
-      "message_id": "1575281724550807572",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1559,13 +1541,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281724550807572",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281725821419620": {
-      "message_id": "1575281725821419620",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1601,13 +1583,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281725821419620",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281734780452987": {
-      "message_id": "1575281734780452987",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1643,13 +1625,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281734780452987",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281742917402855": {
-      "message_id": "1575281742917402855",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1685,13 +1667,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281742917402855",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281751264075864": {
-      "message_id": "1575281751264075864",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1727,13 +1709,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281751264075864",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281762399948812": {
-      "message_id": "1575281762399948812",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1769,13 +1751,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281762399948812",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281773192159415": {
-      "message_id": "1575281773192159415",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1811,13 +1793,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281773192159415",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281776950247502": {
-      "message_id": "1575281776950247502",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1853,13 +1835,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281776950247502",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281784797663300": {
-      "message_id": "1575281784797663300",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1895,13 +1877,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281784797663300",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281793542922338": {
-      "message_id": "1575281793542922338",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1937,13 +1919,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281793542922338",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281801654566960": {
-      "message_id": "1575281801654566960",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -1979,13 +1961,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281801654566960",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281810441773117": {
-      "message_id": "1575281810441773117",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2021,13 +2003,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281810441773117",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281818394034184": {
-      "message_id": "1575281818394034184",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2063,13 +2045,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281818394034184",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281827621634116": {
-      "message_id": "1575281827621634116",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2105,13 +2087,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281827621634116",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281835166929054": {
-      "message_id": "1575281835166929054",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2143,13 +2125,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281835166929054",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281844180484334": {
-      "message_id": "1575281844180484334",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2181,13 +2163,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281844180484334",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281852371959825": {
-      "message_id": "1575281852371959825",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2219,13 +2201,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281852371959825",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281860261449880": {
-      "message_id": "1575281860261449880",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2257,13 +2239,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281860261449880",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281868339675203": {
-      "message_id": "1575281868339675203",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2295,13 +2277,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281868339675203",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281877512622117": {
-      "message_id": "1575281877512622117",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2333,13 +2315,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281877512622117",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281885872136299": {
-      "message_id": "1575281885872136299",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2371,13 +2353,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281885872136299",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281893967007774": {
-      "message_id": "1575281893967007774",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2413,13 +2395,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281893967007774",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281902653284460": {
-      "message_id": "1575281902653284460",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2455,13 +2437,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281902653284460",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281911046082655": {
-      "message_id": "1575281911046082655",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2497,13 +2479,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281911046082655",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281919132962824": {
-      "message_id": "1575281919132962824",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2539,13 +2521,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281919132962824",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281927471104071": {
-      "message_id": "1575281927471104071",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2581,13 +2563,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281927471104071",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281935805059110": {
-      "message_id": "1575281935805059110",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2623,13 +2605,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281935805059110",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281944315297861": {
-      "message_id": "1575281944315297861",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2665,13 +2647,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281944315297861",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281952716488782": {
-      "message_id": "1575281952716488782",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2707,13 +2689,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281952716488782",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281961055027238": {
-      "message_id": "1575281961055027238",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2749,13 +2731,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281961055027238",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281969741439145": {
-      "message_id": "1575281969741439145",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2791,13 +2773,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281969741439145",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281978255613980": {
-      "message_id": "1575281978255613980",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2833,13 +2815,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281978255613980",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281986275254310": {
-      "message_id": "1575281986275254310",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2875,13 +2857,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281986275254310",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575281994605133853": {
-      "message_id": "1575281994605133853",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2917,13 +2899,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575281994605133853",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575282002826100872": {
-      "message_id": "1575282002826100872",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-25T22:46:32.987Z",
       "items": [
         {
@@ -2935,13 +2917,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575282002826100872",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1575650512492306555": {
-      "message_id": "1575650512492306555",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-26T23:12:05.818Z",
       "items": [
         {
@@ -2957,13 +2939,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1575650512492306555",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1576016545350553702": {
-      "message_id": "1576016545350553702",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-27T23:26:36.756Z",
       "items": [
         {
@@ -2979,13 +2961,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1576016545350553702",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1576349424999731317": {
-      "message_id": "1576349424999731317",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-28T21:29:21.124Z",
       "items": [
         {
@@ -3001,13 +2983,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1576349424999731317",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1576675168208822528": {
-      "message_id": "1576675168208822528",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-29T19:03:28.267Z",
       "items": [
         {
@@ -3023,13 +3005,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1576675168208822528",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1577102863170273344": {
-      "message_id": "1577102863170273344",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-11-30T23:23:23.502Z",
       "items": [
         {
@@ -3045,13 +3027,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1577102863170273344",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1577633372405108873": {
-      "message_id": "1577633372405108873",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-12-02T10:31:08.441Z",
       "items": [
         {
@@ -3063,13 +3045,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1577633372405108873",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1578031454984609826": {
-      "message_id": "1578031454984609826",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-12-03T12:53:21.055Z",
       "items": [
         {
@@ -3077,13 +3059,13 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1578031454984609826",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     },
     "1578323623033438310": {
-      "message_id": "1578323623033438310",
       "channel_id": "1557423972633808996",
-      "webhook_id": "1561627676526247938",
       "created_at": "2026-12-04T08:14:05.502Z",
       "items": [
         {
@@ -3091,8 +3073,10 @@
           "scope": "minecraft:catalog"
         }
       ],
+      "message_id": "1578323623033438310",
       "purpose": "alert",
-      "replacement_ids": []
+      "replacement_ids": [],
+      "webhook_id": "1561627676526247938"
     }
   },
   "version": 1
