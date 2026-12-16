@@ -1,21 +1,5 @@
 {
   "messages": {
-    "1561652504792670221": {
-      "archive_sha256": "65dd66a724bfb4e471e968d655d6c6a5c6a44cb16f5b96e45a4b242c4b17d502",
-      "archived_from": "1561039288831836292",
-      "channel_id": "1557423972633808996",
-      "created_at": "2026-10-17T15:32:49.165000Z",
-      "items": [
-        {
-          "key": "af73acc8-ae5b-4521-87b4-d95afd337869",
-          "scope": "minecraft:catalog"
-        }
-      ],
-      "message_id": "1561652504792670221",
-      "purpose": "alert",
-      "replacement_ids": [],
-      "webhook_id": "1561627676526247938"
-    },
     "1574887473958363137": {
       "channel_id": "1557423972633808996",
       "created_at": "2026-11-24T20:39:45.041Z",
