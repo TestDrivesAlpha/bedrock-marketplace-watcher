@@ -2218,6 +2218,23 @@
       "message_id": "1582771851514486901",
       "purpose": "alert",
       "replacement_ids": []
+    },
+    "1582891558053875712": {
+      "channel_id": "1561193740993822740",
+      "created_at": "2026-12-16T22:45:55Z",
+      "items": [
+        {
+          "key": "pokemon-sword|DE|EUR|physical|new",
+          "scope": "deku/pokemon-sword/DE"
+        },
+        {
+          "key": "pokemon-violet|DE|EUR|physical|used",
+          "scope": "deku/pokemon-violet/DE"
+        }
+      ],
+      "message_id": "1582891558053875712",
+      "purpose": "alert",
+      "replacement_ids": []
     }
   },
   "version": 1
