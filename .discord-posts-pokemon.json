@@ -1,30 +1,5 @@
 {
   "messages": {
-    "1561336350006054997": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-18T11:13:14.068000Z",
-      "items": [
-        {
-          "key": "pokemon-sword|DE|EUR|digital|new",
-          "scope": "deku/pokemon-sword/DE"
-        },
-        {
-          "key": "pokemon-sword|DE|EUR|physical|new",
-          "scope": "deku/pokemon-sword/DE"
-        },
-        {
-          "key": "pokemon-sword|US|USD|digital|new",
-          "scope": "deku/pokemon-sword/US"
-        },
-        {
-          "key": "pokemon-sword|US|USD|physical|new",
-          "scope": "deku/pokemon-sword/US"
-        }
-      ],
-      "message_id": "1561336350006054997",
-      "purpose": "overview",
-      "replacement_ids": []
-    },
     "1561336350756839549": {
       "channel_id": "1561193740993822740",
       "created_at": "2026-10-18T11:13:14.247000Z",
@@ -134,31 +109,6 @@
       "purpose": "overview",
       "replacement_ids": []
     },
-    "1561337864179023949": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-18T11:19:15.075000Z",
-      "items": [
-        {
-          "key": "pokemon-violet-the-hidden-treasure-of-area-zero|DE|EUR|digital|new",
-          "scope": "deku/pokemon-violet-the-hidden-treasure-of-area-zero/DE"
-        },
-        {
-          "key": "pokemon-violet-the-hidden-treasure-of-area-zero|US|USD|digital|new",
-          "scope": "deku/pokemon-violet-the-hidden-treasure-of-area-zero/US"
-        },
-        {
-          "key": "pokemon-violet|DE|EUR|digital|new",
-          "scope": "deku/pokemon-violet/DE"
-        },
-        {
-          "key": "pokemon-violet|DE|EUR|physical|new",
-          "scope": "deku/pokemon-violet/DE"
-        }
-      ],
-      "message_id": "1561337864179023949",
-      "purpose": "overview",
-      "replacement_ids": []
-    },
     "1561337867068907569": {
       "channel_id": "1561193740993822740",
       "created_at": "2026-10-18T11:19:15.764000Z",
@@ -199,27 +149,6 @@
       ],
       "message_id": "1561337868876517448",
       "purpose": "overview",
-      "replacement_ids": []
-    },
-    "1561343786439938134": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-18T11:42:47.052000Z",
-      "items": [
-        {
-          "key": "pokemon-sword|DE|EUR|physical|used",
-          "scope": "deku/pokemon-sword/DE"
-        },
-        {
-          "key": "pokemon-sword|US|USD|physical|used",
-          "scope": "deku/pokemon-sword/US"
-        },
-        {
-          "key": "pokemon-violet|DE|EUR|physical|used",
-          "scope": "deku/pokemon-violet/DE"
-        }
-      ],
-      "message_id": "1561343786439938134",
-      "purpose": "alert",
       "replacement_ids": []
     },
     "1561410388187422855": {
@@ -2259,6 +2188,19 @@
         }
       ],
       "message_id": "1583068729237836071",
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583165632441221251": {
+      "channel_id": "1561193740993822740",
+      "created_at": "2026-12-17T16:55:00Z",
+      "items": [
+        {
+          "key": "pokemon-violet|DE|EUR|physical|used",
+          "scope": "deku/pokemon-violet/DE"
+        }
+      ],
+      "message_id": "1583165632441221251",
       "purpose": "alert",
       "replacement_ids": []
     }
