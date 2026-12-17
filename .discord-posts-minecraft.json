@@ -3061,6 +3061,2610 @@
       "purpose": "alert",
       "replacement_ids": [],
       "webhook_id": "1561627676526247938"
+    },
+    "1583200091299119236": {
+      "message_id": "1583200091299119236",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "71a0edf5-9999-4cf2-83cc-48e5c1ab8f0c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "5e1271b9-484c-4a1d-a9f4-5c919e8a0bbb",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "1e2123b3-ce00-4262-a979-9f407c2a1570",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "8f6b2d03-b0c9-4cd5-94bb-bd95ee04f012",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "805c7b50-8bf5-42b1-9b09-01818023f5af",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "11eb1afc-856f-4fe4-8073-e612beb42956",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "25d24ab1-c492-409e-b4a7-41d8fe2d6fa7",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "0267aee6-537c-4397-84af-7dd91dc0aba2",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200092649947167": {
+      "message_id": "1583200092649947167",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "ac127e5e-fdd9-4f7c-b092-b68376c1e84d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "6a232740-5984-400b-8016-755d6763a9e0",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e5886c47-1ea3-43d1-ba2a-9b79f210a8a0",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f24eea4f-d5f8-47c5-8fb3-4f7bb3034f00",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "667a9d6b-1e39-46c6-808e-98e524f9ce4f",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e9479729-5d15-4c8a-8437-fa4dda16faed",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "24a62cd9-b1c7-439f-9315-276b6428d7b9",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "4a1bc2f8-61f2-4caf-baa6-f6f64b9efce0",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200093765632018": {
+      "message_id": "1583200093765632018",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "6e40ffcf-25a7-4695-af08-e9143e67e15b",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ee867613-70da-425f-8b10-7ba5efa020fe",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "b28a7ab2-caa9-46aa-9a93-7ca0ee51220c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "cce8624c-b0d1-4073-bd62-b824a6271a7f",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "6cb7a3c4-88e5-4763-b478-3c739c625417",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "3a8a8c98-85eb-4d86-8310-c61d839bd53c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "500dbac8-209a-4a55-9643-829fd6f8989f",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "b526d37a-62b2-4f5e-ad15-1e315756836a",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200095925567617": {
+      "message_id": "1583200095925567617",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "01b654ca-a129-473d-b7d4-c6830cc5e8c2",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "38cbb018-a6bb-4ff4-9f4d-641f3ef36ee9",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "7a0572ab-fd66-4cf2-959e-88fe24acec11",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f12dd5c2-c860-47a4-ae3b-4593ca4f40b9",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "92757741-04ed-4144-955a-b4a74f18fd63",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "be80769c-825b-4095-8303-95eff597de66",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "6f677d90-4719-4188-9246-ed465d623bca",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "42898ac1-ea33-49c8-ae3d-2e95f383d192",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200096797859899": {
+      "message_id": "1583200096797859899",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "e88a7d4d-758f-4921-b8b8-c9366a4d7c44",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "9fed24a7-b8ab-4658-bce0-6d980ab48c6b",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "eaeeaf87-7cc4-42c6-ad2f-212a78c0204c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "a87323ef-abc4-40ea-a790-0e5734dec98f",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "3ed306fd-f456-4762-9954-f7bcc3e66a5c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "8f054fe3-dc04-4499-b802-4d8d4bf105be",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "b7f46718-2bfd-4d25-a067-bf9d34278125",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "4779abf7-e145-494a-a94a-87f545117281",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200097628328116": {
+      "message_id": "1583200097628328116",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "7b1dbf01-5527-4ef6-8f71-c7112a91f7e7",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "1f7578b1-73fc-41c6-bf06-bba0a0c0a7ef",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e4e273ca-6120-4392-92a8-1ff56622d637",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "dfe6df21-8ac1-46a3-9f22-c047a88319cb",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "5e6039aa-a4a1-4508-880c-564129ce04bc",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "2721f5e6-52ac-45e4-8d01-d55f61aa887d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "65d80643-63ef-48b2-b557-fb133a690ff3",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ef07d824-aa8e-423e-995f-76de08f28c84",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200098710716445": {
+      "message_id": "1583200098710716445",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "bc103678-385d-484e-9337-25cfea9f1594",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "1f4facc0-d080-4773-9e7e-dbc3e5093f12",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "62967df2-b843-4ce1-81f5-36b5e6e27e48",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e51d6948-4f59-4c7a-a7c1-add94828abb6",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "df47e432-ff9a-4d46-9bbc-a2c15a437fe0",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ec925496-b155-4052-bf97-07801e15c47b",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e4321bd7-a1e4-4518-aa0a-23a16ee743a0",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "1217ccc0-30aa-4d65-8f96-a32f889e6fac",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200099964690575": {
+      "message_id": "1583200099964690575",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "f4dba9b7-273b-490b-ba70-576900b035d9",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "dd4828b3-e7d9-442e-a760-61a816efdb6c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "080c31c8-4833-4632-89de-2b2e9d10ce53",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "269d5c70-6d4e-4dd1-bdd5-ec3fb1a9061e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "9427d642-f49c-474e-8ccf-a3ed314427d7",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "07976348-a939-448e-8bfe-d611ccc74c6d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "4b4a6c2d-39b8-4b6d-bf66-0312bc0b18ae",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "5dedec9b-05bd-4a72-9e43-d3157a15c0e1",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200101315387475": {
+      "message_id": "1583200101315387475",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "22beb257-90e4-46c7-9a12-4731095a8b33",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c06fa098-1348-4842-b79b-046d4afeb4d3",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "d11b1415-d018-45b2-8fb7-1c598dda4a4c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "761bd769-bb7a-4af7-9543-ae9ad246b463",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ae6983e2-3b09-4923-94a7-ec8bbaba0ce1",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "26c0b43a-33d9-4512-a530-3aeb52487e6e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "b5a738c2-55a8-4ba4-aa39-55448cf0fc72",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "9e9d68f1-9c3e-468a-8fa5-23f9a9299f9e",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200102321881099": {
+      "message_id": "1583200102321881099",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "da955acb-6c5f-4930-9610-ac897f79afa0",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "026e14b6-f712-4f7b-80b9-4e2a57c50fd7",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "3d5672e2-f25c-4264-bfc0-f5fd670a17e1",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "a389cb85-fd9e-4688-a04c-2c6d56017753",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "18525fe0-60b8-4f52-93f6-d83c933913a4",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "74f4255d-66ed-49ff-9dba-7d7ca291261d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c62a1225-67d6-4445-8be6-6b58e7a2da70",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "6f34c035-04a4-4b0e-956c-8d2442757a78",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200104305922320": {
+      "message_id": "1583200104305922320",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "7331f602-8109-43bc-8277-63ddd3d80fea",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ce3e371b-81ee-4a22-a37a-b7e3d3935a8a",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "9f8cedab-db94-4e16-ad7a-300df4aabafb",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c34660dc-7c8d-4ebe-9069-bc38b9066a6a",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e7394f90-7e07-4ee4-9d95-620344d5b3ad",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "10bc97ce-77f3-4652-8866-a428cdcf5889",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e7a75838-ab72-4c0b-ba23-782fce1bd56c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "87ee3849-165f-4b4f-882b-ccf120d97dec",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200105568280824": {
+      "message_id": "1583200105568280824",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "513a57fb-00b5-454a-966b-b8c75c54c613",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "6c8edde6-0a4d-4766-8c91-16edba043502",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "011acb3b-3bc4-4b31-a261-ce9da14ba50c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "39de2215-e7c6-4738-9afd-41048c51f10f",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "309125cb-f956-47b3-a2f7-ab8edc039af5",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f12c59d7-94b4-49de-853c-dc9e14770280",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "54fa35de-b3a4-4553-87c1-9a3bc7d4a860",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "0c5e69b9-feea-4906-adfe-2a4f1c20075d",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200106763649113": {
+      "message_id": "1583200106763649113",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "40f629d5-64bd-4715-ac15-9432aa6d1c8f",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "854e3a57-9274-4268-b594-cde9b24d1408",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "75e727ce-e573-44b1-a9f2-60762eeec99d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "a25da056-b0c1-43d3-afcc-64c6b116e8e5",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "93ce7e42-79ad-4052-88e9-cf77b9b6e3b8",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "72226960-e3e8-4da4-bceb-b4432a975bbe",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "0e4331c8-371c-4df0-8a5f-d4e63ba98af8",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200108395372723": {
+      "message_id": "1583200108395372723",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "3289419a-f9de-45a2-82c8-230874f2f035",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "0b5fe1e6-6249-40a2-977f-2032f4d62cab",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "dc00eae9-ea33-401c-937b-f855d198e8c4",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "a3e8409e-c263-412b-9dd3-e8a0d0ce61da",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "261d03cd-34ca-4a21-97a3-5ee664f5ff65",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "9c3be6fd-ec62-45a5-b61c-217a6e62ae16",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "4710635b-0a3f-4d3a-8990-b45232ae6b14",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200109733216345": {
+      "message_id": "1583200109733216345",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "227e4c86-fd23-46cd-bd8c-96d6aeaf9c11",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "83501a7f-9b17-48c8-bbf9-6449ba9c94f5",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "941034d4-0c1f-4fe6-b867-ae0721b53879",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "3b049a78-df91-472f-bee7-c918aa95b903",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "2979f57b-ad34-4465-bf36-a138fd69d141",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "63f10f3e-d1c4-4b33-9803-41e856495527",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "cb02aca0-c3a9-4320-9ff9-070a7fbd223f",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "70e5696e-9149-4159-b37e-a671390c48d8",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200111197167676": {
+      "message_id": "1583200111197167676",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "3ab8f0bb-8daf-41cb-8e70-d46378f976e8",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "274e02d7-0d5d-496a-909d-914d8891b8af",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "767ea4f7-28c5-4fe4-9f10-93a23bae5103",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "cec30ed9-0b5e-418d-98fa-e3b83f01265b",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e11d88e2-c182-49ea-a985-b013f57d29e6",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "5d08f3ef-df41-45a7-9fa7-f4d60e0a8340",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "0672d0ae-5cf2-487f-ae9b-b57f4a57d1e9",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "36df9921-2c0e-4a92-9104-20082e9164d4",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200112967163922": {
+      "message_id": "1583200112967163922",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "cd927ddf-5334-4b9a-8be4-b2cd0c57004f",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "d80c70f7-5c3a-430f-ae2c-7a7691873b86",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "26a43fa5-b0a8-4a93-ae32-1fe20005de49",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "008ff544-821a-4a05-8d84-3956322f4a6e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "08cf62af-3110-4a24-a7c6-433b5112216e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e4580bf5-d459-4811-8d7b-78c6696af337",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "5b7d73d2-20d7-4f37-aa0f-e8c8710c81e7",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "152d6013-badf-44bb-acd9-227de91ab566",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200114003026071": {
+      "message_id": "1583200114003026071",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "a76099cb-7573-4732-a5e7-c6bbc2c1924e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "78cb3501-58bf-46a4-9acd-dd1e8808d988",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "d11dcfa3-dc64-4a94-8643-a5edce0ccb4b",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "dce99ee3-16f0-40d6-98ce-0aaff288efe9",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "7f571fa0-f88c-41de-97a0-ed175e54be00",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "d9a25df0-e779-4067-82d3-5c4678334c4a",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "43354320-fa9a-4b36-9712-972f120c8859",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "2e8c343a-0a4b-479b-999f-240243b6a1fb",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "0c7d3112-fe1f-4012-974c-b055c1926c19",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200114988556337": {
+      "message_id": "1583200114988556337",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "1386b9d9-d79d-40c4-8094-c38ea4306464",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "40f4e026-577e-4a67-baaf-c1a483eec3c1",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "445de487-c23f-4e3e-bf8d-79c69fef95ef",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e7aa7f42-0dc1-4d85-910e-66c2a3903f85",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "31c3b898-af69-4eac-81ff-dc737e2b7a89",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "17f224dd-ee05-4153-a4bd-585271624405",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "4492b0be-77b4-4f9b-8879-ef67efad7234",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c152c994-cc96-49b0-9bcb-1c27f05e4654",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ccacae07-6ab9-4e91-bdd6-1da5a7c29122",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200117660455032": {
+      "message_id": "1583200117660455032",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "b71755e6-9ae7-4c51-9354-1f956a512988",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "af437c07-1bf5-49c5-93d3-9dd192fcbaed",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "a6f059c0-af8e-421c-a0ee-17e1d790ae08",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "475a7b88-adec-4e93-a8ba-b006bdd53310",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "699e14c6-a4a4-4303-85b8-7650814653a1",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "54cf7a03-78d3-42c6-a46c-59e96f42488b",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f9f674b9-734d-4a98-85e5-b65da4c5addd",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "80e3e32e-fca5-49fb-92db-55bc4239cc88",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200118704705667": {
+      "message_id": "1583200118704705667",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "a853a206-0682-4dc7-ae6d-a2c0cf958cc2",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c669fd73-64a0-4278-9237-47267b7c27f1",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "22ee4552-a4d3-46a1-a401-b4bb051ee4ec",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "8ad1d698-a2db-4d25-91af-4efad11708ee",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "93e6b2f0-dd9e-4c53-abfd-7f26eeb70f2e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "9f2f21e6-3584-4479-8b5a-b21a971ffc26",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "d8d453d7-0454-4341-83fd-f60db9f4d81b",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ac60f787-88e3-43c6-907a-7d511647608a",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200120152006775": {
+      "message_id": "1583200120152006775",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "5ab325c6-61b7-43f6-8673-e979104a8767",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "2bbcc753-48fe-47c5-a2f2-8f4c0677165e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "fe4f0393-7b1c-4051-80bb-0b248fc99dc7",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "5ed0af88-6e06-473e-b646-fbc3281d6b59",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c1c77a0e-6c2b-4e87-81f2-947179027c07",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ff268116-6450-44ed-a4b3-d25c1672b825",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "211125ac-e526-452b-87e5-1803eb3f3973",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "d5f5a641-308f-4400-9ba0-e065f32e3f68",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200121347248237": {
+      "message_id": "1583200121347248237",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "443b7d67-49cb-4255-ae6a-d83c80d8cccc",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c464ce69-b467-4968-89ac-1ea0277a4791",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "8a84fec6-e9e9-476a-b9b2-540767f27a23",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "35d0b0a1-84ed-46d4-88b5-aaa28bfd4f48",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "dad404c6-20eb-4e53-9397-1c43cebc84a7",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "68a766ae-a2c2-4989-89c7-44df6d2bc52e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f42d8913-8f53-4fa0-b8d9-22a37480b95c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "10ff7b3e-5ed7-46e0-9ad0-4eef8741db8b",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200124002107584": {
+      "message_id": "1583200124002107584",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "533b0162-e638-4ca0-94ea-d4ae042329bb",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "7e1f60eb-7e20-400d-bdff-133e3d58256a",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "bdc8d574-0843-472a-b137-352de5200dbd",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "edfa1c77-5520-49af-9f0c-aa3266acffab",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "64df09d1-a339-4939-99bd-f7c931f204b7",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c6d27f11-b63b-49aa-8fd5-b9c2dce99a15",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "2b3db151-f08c-4f5b-b327-dbc6a5b6259e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "d620e549-c0a7-4d88-9e6b-ddc6c4545d9f",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "84546b74-b86f-498f-a7df-bc1eb4b62b9c",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200124878852214": {
+      "message_id": "1583200124878852214",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "642c8b1d-cfb5-471a-bae1-9ea71b939746",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "1a78543a-57cb-471a-b863-2cd00c280c05",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "d642849b-6425-429e-a2ae-81af646c8ae3",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c83c084e-c0d3-4e40-afc6-2b09134ab6a6",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c177dd14-de26-461f-a453-38e96015d30c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "a51e50dc-7fc0-4678-9087-f0894b10570f",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "59e75c48-124e-4d6e-bc38-7fc2160c83b9",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "88dbb84b-2468-401c-97e2-d0f39923368f",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200127387045990": {
+      "message_id": "1583200127387045990",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "cba216ca-7f6f-4a8e-a065-3d1c3b6db712",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "1eab6aec-3116-42eb-9992-2336c8ba6049",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "738cd71a-1b8f-44b5-9fb8-31405cbd8aa1",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "965de5c6-a5c1-4b02-a4d3-083c659a07c1",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "be41814e-29ec-46d8-8767-53391e946bfb",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f92fd5c2-fd9d-4823-bb7b-97c000383ae2",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f1d2607a-dd29-4fd2-8f80-34c987e0eb75",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f16c4a27-45f9-4fdd-b17e-732697525464",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200128616108083": {
+      "message_id": "1583200128616108083",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "e951d10b-b490-402a-b209-c32094f59178",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "73410210-710b-4e27-bd5c-9163709da5da",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "dc8db1a8-10ac-4c9d-aaa5-805d48a8932a",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f8d6f789-0d36-48d9-bcca-c5e1bd67b9fc",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "261d10ff-ab3c-4a1d-bc66-6c7adb8646f7",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "03671769-b5cd-4877-93c4-608f2b5f7415",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "624bb14d-d279-40fd-b0d9-bdfb857853ab",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "fedb3956-2db1-4472-b87b-cebaff6f56d3",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200129660223827": {
+      "message_id": "1583200129660223827",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "daa3affb-32b0-4722-b214-9c2e891f3d60",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c2401b96-91e8-43bd-8e87-4bcb61c16c78",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ede8c3d5-9487-4e4c-9635-2f8086e8893c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "7e23fb18-107b-456b-8cd4-f1ee420e1166",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f80437b0-faee-49e5-90e9-42e3eff5ff2e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e54fd34c-c928-4680-b4b5-48246eddef2e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "5d6daf66-2d2f-4362-abea-ea00355f4e9d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "031be6bb-3f50-4a2c-849d-b3c331979579",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200132097122456": {
+      "message_id": "1583200132097122456",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "84fd3d8e-312b-4474-88f4-8a060545c079",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f0f7e295-19a0-4d55-90fc-bac120fd5a2f",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "fb9bada1-7287-4cb8-8eda-12697c0aafc7",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "dde0a780-b6fa-4d07-be09-68f2c9bcb558",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "a14c72f8-8f84-4ced-9d49-075f379bdff2",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "d2e7c581-35f9-4847-a74d-6f987c24f3c8",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "5ce3d7bd-1ea5-4109-b108-bf05af2dd7df",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "efb0b8eb-236e-487a-b721-fe4de29ca209",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200133435367563": {
+      "message_id": "1583200133435367563",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "ea14f201-96d4-41ec-b5d4-c8a92a4d6aaf",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "cdf0e4ea-d266-437e-a799-e8a0feeb47b6",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "900a5bed-43e0-43ae-bfec-7e02c353be9b",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f31856f7-8180-4d46-9f2d-49d5e0226040",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "5c7130f2-90c7-416a-b3f8-d5ef531bfc82",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "7f450b2b-6e18-4937-b898-eebb7095ab19",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f05b56f5-61eb-4c09-acb3-b86d6ba83ca9",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f8c90122-7fae-415d-8642-5d642f555e83",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ee086c1e-1f0b-4c98-b575-9143dabe8455",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200136220381202": {
+      "message_id": "1583200136220381202",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "cd6341f3-9bb8-4c02-89a7-f0e89eba0a30",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "8a7d8595-97f8-415e-9b47-26ac5755b691",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "53f71aec-f2bc-4f8c-abbf-ca79d17b785a",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "3c42cc21-b69b-4855-9436-047d931f87a7",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "d7d2641e-c5fb-43f4-83b7-2f31cd6a862f",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "66c931c8-439a-4439-8b22-ec3e2287ae56",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "eb51a772-c419-4c21-b664-100c5b906356",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "546733d4-6a02-4f38-b920-fa30a0306dff",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200137176551474": {
+      "message_id": "1583200137176551474",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "2abe3b87-9530-4c1f-ba3b-a367a0c4ba71",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "bc5f4c91-a9a0-48f8-804d-c08016a251b2",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "887f3ce6-2043-4645-9afa-61ac3bc34143",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "b4ceda86-1ee5-47d4-8f3a-39f5b7362aa8",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "88bf8465-d2b7-4f25-88ee-c3a02b810ec5",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "6404a748-3a9d-4d62-9185-7f73826b471a",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "7543bca1-50d7-4695-9a7f-c424f2381474",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "7ea2eb6d-1597-42ac-9c26-cdd6f55f4bea",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f0589f28-7398-4506-b7c6-61647716b0c6",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200138393034884": {
+      "message_id": "1583200138393034884",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "ce7f2666-2569-4629-9da7-5898116f1907",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "bf5b4488-ad41-480f-a9b7-056b85caef8e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "b37d68ae-d388-4a80-a84f-2744f1ca388c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "dde0e23a-7748-4780-8026-6c7972795a38",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "baf77e76-2bb5-45da-bbde-5b420c091449",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e66ab1c6-da98-4ac8-bac9-16f878b38e54",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "de7e473c-36a3-4bce-88a4-cc5cecaba70f",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "72c3d901-215c-487e-b9a7-a285342894ed",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "1150a5f1-cee6-4039-a9c1-b1698eaccdf5",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200141068869751": {
+      "message_id": "1583200141068869751",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "5e40a398-1c92-4e2e-8ec8-356d4938049d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "63bb0176-4248-4de1-80b2-d078e701c235",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "9abb95c8-4809-4b53-bd1b-83fe1a9e4a80",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f24aa337-ae6c-44eb-a9ce-d5deb3e80915",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "5fa5cc14-53f1-42f8-b925-ead0427a7662",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "0fb37a78-57bd-40b0-a01a-11c1ebb89dc3",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "d0bc3539-9aa4-4f2d-b78e-5a3f2ec81cf7",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ff8dc491-7326-449b-81dc-e23f2edb2cf9",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c7b0a48f-9f6c-498e-97e0-dc52f512c979",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200144277373037": {
+      "message_id": "1583200144277373037",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "ee9f1284-c4c9-43dc-80e3-364b650bbbce",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "84ea5a3a-ebc0-4eb7-8804-06e1fd7ed232",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "5e23431b-7866-49eb-beaa-d727bb065ac9",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c2d90be9-10aa-4f33-8914-a1af7facb8fd",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "8df6f178-36ed-4826-bc8e-57346c7e6c76",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "dbb0d5a1-504a-455e-961c-8f70cdff30fc",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "70b36816-8d5d-433a-a817-1948262ad543",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "fc8294c5-0b75-480c-8b90-52cbe494ac60",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "2932c75c-a1aa-4b59-983c-b24f5a5118bd",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200146047369386": {
+      "message_id": "1583200146047369386",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "52b1b424-4fa2-4a07-aa56-a0f44be4bbe3",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "3a9feafc-5e39-4a55-8b66-520cbb9eba97",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "6ad48ce8-e17a-43dd-ba86-57723ff6cfd2",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "fbad8b9f-2c1e-4851-8a9f-9d1c7a4d7a06",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f438a939-d0aa-4009-ad49-6f0ffa382602",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c3d6707a-a4a5-498a-9495-0084f8656b6f",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "7c26124f-5493-4b1b-b80c-e02c6941651b",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "867fcae6-b320-4550-ab24-edfb2ebd2655",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ffa42c87-eb39-43db-9545-453ba9b35723",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200150627553289": {
+      "message_id": "1583200150627553289",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "a3ea1863-cdfb-40e8-b6ac-bd0af940cd18",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e3f81860-43de-457f-a491-8e03f83a32e7",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "954fb49b-0070-40e2-abda-b012495db7a9",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "cf4ae305-bfe3-4e6b-bd86-fdfc9091e589",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "314c1ddf-1f27-4c72-99b4-a2706d8d1677",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c636a079-b969-4d09-96c8-4897f8148854",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "1ba2823c-2f6c-4d5c-81bf-ff0ea94975a7",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "624fa288-4ffe-453e-92e9-9e53893870ca",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "2c9dedd5-0918-41e5-ac58-d952a2bae7a6",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200158777221261": {
+      "message_id": "1583200158777221261",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "c627051d-d062-4322-a533-a7b52238500d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "2e5049f1-cf17-4fba-b60d-d1d92284e3bc",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e8bf22b0-24e1-4007-94c5-0840fb4d97d4",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "7cb1d924-4a39-452d-88bc-daa5f8843f54",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c71645fb-e3ed-4777-a475-1545adb15b54",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "6adb030e-d926-4588-b590-0370beb2dabb",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "a6989e80-441f-4992-a50f-2cb556b907ee",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "338de759-0783-47a3-b926-bc7f0bd7837d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e71feee9-5fab-4eb5-ab05-c72dcef9e73b",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200167174082830": {
+      "message_id": "1583200167174082830",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "e416fae4-7dfa-495d-ade4-63150a058bf3",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "76427135-f29f-4d2b-8d97-4b66258a7e13",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "39600c3f-6b46-4ae4-862f-d5f1f85a12fe",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "7d74d670-9990-469d-ac3c-972423429fd7",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "548b99ff-688e-4689-a0fd-354f4e32e698",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "a458275c-4cca-4c22-a111-a026f005c858",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "784c2b96-14fe-4c5b-9c8d-05375ed874cd",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "00f47889-12b4-45b3-8411-2dc667663e9d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "4bf1bd1e-5f11-4321-b1b5-e1d825afaabb",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200175885787286": {
+      "message_id": "1583200175885787286",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "d35b9456-8068-4bb2-826f-333bc4e1d29d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "88690718-fe1e-494a-b719-d302c36305de",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "7298f3c1-ef98-4195-b95c-a5fec6438f7e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "96d44e78-c0c9-4214-afe0-e5b4a77767cb",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "5eddc134-bdf3-4a84-b7c5-ee0504402be9",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "fa3d4ba2-fdfd-4b85-9a53-ebea89e2bdac",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "08a243e0-77d8-40ed-adf0-f540b64507f7",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c864ec29-e9fd-460c-851f-2e6db4f493ca",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "4603e2a0-9e9f-428b-8dda-44821639aec3",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200184014348377": {
+      "message_id": "1583200184014348377",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "06dcf69d-d9f8-4817-890c-2b8dd1040cf4",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "b34587c5-e453-4fad-b2d5-95629f2ce0af",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "24c518c5-04b2-45fe-9868-7c8b35a6dd1a",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "2a2e43e8-fcb4-4286-8b43-8d87b7e0fb50",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "6f59d772-7b67-488f-94b5-93e5205f2056",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c11a76ac-49ba-4c52-85fc-27940ef3b212",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "20905823-b542-4787-b8c9-3cb64e0e1c59",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "20464d7c-15c4-4067-b783-9714354ffa1b",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "3b68ce1a-ac3a-4423-89b6-5fe2df72c347",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200192402817105": {
+      "message_id": "1583200192402817105",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "c9c0e216-2d92-47bf-86ad-64e82746d7c1",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "73d73083-7e1d-4c60-b245-63e75db8317e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "8ad6eafc-a04e-49e6-8a0d-b60f7e93e6e2",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "da220758-56bc-4f99-a5a2-4a805012af50",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "95326a8a-4f7f-4907-986f-41cdd8cc36f6",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f057adbd-0ada-474d-bb76-bed951284b63",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "0b8134ca-c682-422b-9a17-1d4a8f91bb8c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "7cd8bbb7-1938-446b-930d-d572b293a935",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200200770453593": {
+      "message_id": "1583200200770453593",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "ba7235da-ee30-411c-ae27-7d38176937cc",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "36474742-1eff-4224-950c-5ab1eceabe52",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "12748a95-4143-47e0-b451-1f36a1a1f557",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "4d0a3752-1ec9-4f85-9ff2-b5da78ce82c1",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "a7148c9c-baa9-44e0-a4d2-7dbefa7de079",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "9148398a-a6e8-41c8-ad8d-5126c4d4ef78",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "4fabfbab-89ad-4876-8e53-bc9643d46e51",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "7d3dd09b-a411-45a3-a821-98bfda2d29a2",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "78b6e63b-20f3-46f5-9913-2c5fd11ce825",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200209201012827": {
+      "message_id": "1583200209201012827",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "f62bc95e-2dc3-47c2-a7ef-e4eb7f86c36d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c21a72fd-cc5a-4272-98ee-344a4155250a",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ab680264-0cfc-4b99-900b-31d92f16bb45",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "eb5f2ff5-60d1-4008-8f64-b38fd282660a",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "7223ee82-20bd-48f8-9522-4d8ef79b2933",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "d7d15c12-f5d4-4bcc-8655-d161d78c392a",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "3864f605-805c-4476-ae89-d3f11f6ef13a",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "42308cfa-9181-41b9-a034-49dda7ba5636",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "183d354e-6958-47f6-86eb-1180eca54499",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200217547673637": {
+      "message_id": "1583200217547673637",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "fd5fe368-cade-4a22-8157-281058a24c5c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f5bdb521-807e-4280-9335-0cbded4a7276",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ebde13b0-4167-4a7f-a2dd-72217b1476ef",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "15a65607-88bd-408c-ac0d-8fc23e0242d1",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "304a996b-2e26-4868-9fda-4a86a28dd154",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "d228a27f-1b12-4bec-a90c-79356bc7d0e5",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ff231ee6-e2f7-48de-92e8-586a89618032",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "138b0865-8eb4-4777-bab1-7b7d5b751426",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "2249c366-c812-4fe5-a6ec-abe9d6bea6bc",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200225852657825": {
+      "message_id": "1583200225852657825",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "bc756e7f-ab6d-4316-8a0f-9541c3bfe118",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "8ed57d15-5894-4f45-8a8a-125a574e26e5",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "fb442dc9-f315-4e9c-9d1e-6c80b60ecd45",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f462129d-c98c-4005-8b15-fa0b1a98d06f",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "54f386b6-60a5-4e32-8208-e8a61dd11540",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e9e19e4d-417a-4375-a007-590948adddbb",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ea0f9721-83fa-4b05-aa89-52de456d1255",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "0d133e7d-c476-4bf9-9e0b-4ebedddba825",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "31ea5162-9350-4b61-9d2f-a1d8ef3ed90c",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200234291593248": {
+      "message_id": "1583200234291593248",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "b0fc3cf9-e9a0-4bde-ad95-ae9720582959",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "885ae5a7-25e1-476c-9d78-471904eac89c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "63c92872-dc28-4f31-be34-824c6557aff4",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "242aa206-079c-4650-90ef-e8e50013e9aa",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "a1a1dc0f-6726-4030-9428-46ae7755af76",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e53ad5bf-b27b-4990-8b7c-ff2f16f12427",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "b9969054-2ab6-4bd8-ab9b-161d7d3c146d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "0f622440-4919-4a92-9e1b-838b316eb81b",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "751dceb2-7a99-41c0-aa2f-5e009ce52a0f",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200242705375271": {
+      "message_id": "1583200242705375271",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "31b00627-4674-423e-a046-863958969181",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "5773535c-d378-47a3-b25e-1ece9e1c2340",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "12a90ac1-06bb-4000-9abf-383ca1c1df6b",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "46bfd384-a103-49e0-b7e5-990e2fa5ee8d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "df5a0741-d870-4dcc-88c9-493b815da5cf",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ae84319f-84a4-47c2-9b39-670227475a1b",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "da11d052-dfa7-46e0-b212-3ddd6db42bfd",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "68f37b02-1b8a-4b8b-a746-6fdc3e6f5582",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c29b5c26-e140-4ce1-a407-cd0aa0cdc3eb",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200251131470014": {
+      "message_id": "1583200251131470014",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "1bca9a28-7cda-4feb-a4db-30a03ae771f9",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "9e760170-bd69-4096-8ca5-5a2736f5ea95",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "2b66c5ae-2e9e-457f-82d9-810776f07e09",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "140954d7-2225-49c4-8549-d5b1c9be668e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "3ebb8b5f-e2f2-4a76-95a0-46b59cf9efc4",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "7aa95f67-7243-4b42-8c86-3dcd0a649f15",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ba2fcf39-1786-402d-9a0b-47713393caf3",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "5a022922-e38b-404a-8198-acf3c285491d",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200259536851003": {
+      "message_id": "1583200259536851003",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "a1f41469-d937-4b58-97e8-09ebb4196fa7",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "a3e3c322-4758-49ba-95dc-2af12602a422",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "eabbf1c9-15f2-4820-a125-a93a6124cc4d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "9bb008d9-cddb-4ee0-9c35-620153602690",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "8680ec0f-9b1b-4027-9007-8d60a409a0fe",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "64406e21-4bc2-44ee-9bf1-0cb543721973",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "bc49c3d8-5899-4f21-b6ae-ac6dc3582285",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "9e54c2fa-1ae3-4c8e-a6c5-8694cb34e894",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200270832377935": {
+      "message_id": "1583200270832377935",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "54fbd245-e0de-48d9-af07-3ae51359ff33",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "537f800a-8b58-46ae-9e6b-dccef957ce47",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ad541b6d-91a6-4a7a-9598-88fd8914dec3",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "551f4979-eb59-42eb-9e01-7c6dddc53315",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "49ee44f3-dc34-41aa-9d64-bcade815d4be",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "94864745-5a54-4daf-899e-fbbe21f0142d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "333e0a34-858b-4e12-80b5-fc972db9eb8c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "eab9222c-10ee-490c-a214-9dc323021a21",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c0383dda-4c22-449c-b910-fc005d0a9544",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200276398084190": {
+      "message_id": "1583200276398084190",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "65cb75cc-9865-40ee-a787-394054f7ddbd",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "bf9c0725-37f0-4065-9c45-7d9966612d75",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "0aae2e6b-93e1-49fd-b3b7-0b7cded5a5c4",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "8088d7f7-22dd-4541-b885-e41b996a52e1",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "8e0fa5dc-2ee9-40b4-b94f-96c3440d8d61",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c979d123-6bec-4f79-9cc1-ad845baf0206",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "4ad37391-06bb-41db-8c01-7f5ec98f061c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "9caa62b7-d7c3-4868-bb4e-9f25bc0742b8",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "57692ff7-38ed-4f76-a7c9-5c914e5be0e1",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200284568719419": {
+      "message_id": "1583200284568719419",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "9127baca-7e11-40ce-9c1c-a45ab13c53c5",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "860e4a07-56bc-4630-849d-b428f4fc5dda",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ea166177-93da-482a-8371-99c522d33ada",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c3892888-9794-43f9-a6ae-8df0513eff8e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "9ab7895d-5265-4fc2-b0c6-a6eaf9f1e8d2",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "3f3412b7-c72b-41f2-81b1-01c9bfd1efeb",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "1eba3c61-c89a-48c3-a6e2-5688b5062cf9",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "da7a290e-1555-434e-98d8-29b305d7e365",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "7ad7ce0b-e4de-4109-a436-aa712a1a3087",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200293565374533": {
+      "message_id": "1583200293565374533",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "c377b2c1-f233-4ffa-b409-d39165768f0d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "eb215fbe-8b0c-4b13-bd9b-b704cf1c148d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "20b8d758-89be-4975-8f21-4e696c791174",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "2c505eae-790f-43f3-aa8d-e33abca5c67c",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "92151fa2-d7c9-420c-80b4-94b33ef5ab12",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "24132dcd-2753-4de1-b789-8fbc271c150a",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "bc9a5c52-49f4-4560-a718-9ae376966fc2",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ade4af56-a677-445d-a6ed-628e28eb7d88",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "dd75a43a-4164-444b-8eb1-cecec639ef5c",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200301433888938": {
+      "message_id": "1583200301433888938",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "b944d45b-90ff-4dfd-ad15-ba2339546137",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "98c84d1b-194f-435f-90e8-f4ed3c163034",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "5eaa99d7-766f-4f81-8aed-3d45b7a72b6d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "cb71f50a-edb0-4fac-b30b-d69e43f87e23",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "9dcd2823-c6c5-471a-9c66-9daa79c23fe2",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "55c83e7e-a03c-419e-8689-548d24a700ed",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "a6ffa5d4-56aa-4998-bba2-8c3829025504",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "4dad6fba-7987-4420-8bc8-346fc098955c",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200309864431677": {
+      "message_id": "1583200309864431677",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "d77942ee-0a74-47fb-abc7-91653248c78f",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "321684f9-3b12-4ce7-8c31-45df8d1468a8",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ffaee677-2f76-4465-a460-6ed95706a238",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "3a214578-f5e9-4d52-870e-5534e4bad2cc",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "cc9ef452-fdb3-424b-b2ba-247c9bce7314",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ce6ed56f-f0d3-4a30-87f7-dfff335d3d4a",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "c051b523-88e7-4e0c-a6a5-ac120c456d3e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "72ba8112-410d-4296-b479-1d4fe824fb47",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "edd3f7ba-186c-44fc-b0fa-22a3ea28556e",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200318349377716": {
+      "message_id": "1583200318349377716",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "ffa4d5e3-f69f-453d-9ce1-f714923e81bf",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "fd2143a8-a688-44b8-af0d-feeb6c51f295",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "eaf1fbc9-05f7-4316-a7a1-70a2a09cb291",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "764fc36e-df51-4f69-b71a-fee17fb630ad",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "f3531a54-7efb-48d9-ae33-c1f3fe70369e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e8be4fdc-3b1b-47df-bca4-9ae5d2702b3d",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "b3f754e9-ba2a-44fe-8c03-92f171087f3e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "4b5ab9d8-4eaf-4535-84ca-dbf83aa7aa75",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "ef67a05b-06d6-4589-9e9c-54803eab2c61",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200327014940774": {
+      "message_id": "1583200327014940774",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "fc0c8bbb-d069-4e2a-a37c-446540f34cab",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "cc09df91-6409-4921-921d-b98309018d03",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "77fe81c9-a56f-4ee3-8fea-800c37da8794",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "6de5dad7-91bb-4035-bef4-eb9eca88025e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "45dddb5f-f59a-4256-a4c9-3f2c198e1cd9",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "3e2636de-fa4d-4b8f-b497-e9984cc272c0",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "2219ed0d-d0e0-411d-b6f4-fcf587d3827f",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "fc5760e5-ed30-4ffd-b3dc-354e2e7c2a10",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "225da409-2a87-4af5-9bc1-aff56c8d2b64",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200334963282110": {
+      "message_id": "1583200334963282110",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "80bcd76c-d48e-4bfa-ad5f-8879e64e185e",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "e8dc3bb5-b32b-440a-bc84-2cefcc526711",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "50f0f0b1-c01c-4304-b809-be8143bc7c48",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "d037a51a-d9e8-4684-9c39-08ac51573526",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "a9152215-0d95-41ad-9b80-fa758b444a62",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "aeab805c-5655-453b-aac6-e992c2e2cf72",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "30e4ed1b-4910-44d0-82e2-c72bb907b301",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "81d2524c-d5e6-4b90-92a3-a237e2307986",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583200343272194084": {
+      "message_id": "1583200343272194084",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-17T19:11:18.234Z",
+      "items": [
+        {
+          "key": "f9a7378f-0828-42e4-abeb-f2b33e391844",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "8129501c-d301-4952-98f8-2e89d4854de5",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "77dd3cad-a65d-4f83-9903-8529937b2544",
+          "scope": "minecraft:catalog"
+        },
+        {
+          "key": "0dece275-450b-4715-b190-dadfab7b4755",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
     }
   },
   "version": 1
