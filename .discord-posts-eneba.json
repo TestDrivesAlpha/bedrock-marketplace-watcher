@@ -1493,6 +1493,19 @@
       "message_id": "1582771793629024397",
       "purpose": "alert",
       "replacement_ids": []
+    },
+    "1583068680042848307": {
+      "channel_id": "1561193661645987920",
+      "created_at": "2026-12-17T10:29:39.796381Z",
+      "items": [
+        {
+          "key": "campaign:cb8c362d36e5b8022e1df42b",
+          "scope": "eneba-campaigns:US"
+        }
+      ],
+      "message_id": "1583068680042848307",
+      "purpose": "alert",
+      "replacement_ids": []
     }
   },
   "version": 1
