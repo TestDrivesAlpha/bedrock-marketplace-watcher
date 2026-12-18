@@ -1,18 +1,5 @@
 {
   "messages": {
-    "1561609166194343948": {
-      "channel_id": "1561193661645987920",
-      "created_at": "2026-10-19T05:17:11.366676Z",
-      "items": [
-        {
-          "key": "offer:xbox-minecraft-minecoins-pack-1720-coins-xbox-one-xbox-live-key-global|EUR|US",
-          "scope": "eneba-minecoins:US:EUR"
-        }
-      ],
-      "message_id": "1561609166194343948",
-      "purpose": "alert",
-      "replacement_ids": []
-    },
     "1561650176408420367": {
       "channel_id": "1561193661645987920",
       "created_at": "2026-10-19T08:00:09.359287Z",
