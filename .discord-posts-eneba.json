@@ -1,18 +1,5 @@
 {
   "messages": {
-    "1561698957347004518": {
-      "channel_id": "1561193661645987920",
-      "created_at": "2026-10-19T11:13:59.888343Z",
-      "items": [
-        {
-          "key": "offer:xbox-minecraft-minecoins-pack-1720-coins-xbox-one-xbox-live-key-global|EUR|US",
-          "scope": "eneba-minecoins:US:EUR"
-        }
-      ],
-      "message_id": "1561698957347004518",
-      "purpose": "alert",
-      "replacement_ids": []
-    },
     "1562011331270418513": {
       "channel_id": "1561193661645987920",
       "created_at": "2026-10-20T07:55:13.252911Z",
@@ -1331,6 +1318,19 @@
       "purpose": "overview",
       "replacement_ids": [],
       "webhook_id": "1561258940581412904"
+    },
+    "1583563158298304643": {
+      "channel_id": "1561193661645987920",
+      "created_at": "2026-12-18T19:14:33.070654Z",
+      "items": [
+        {
+          "key": "offer:xbox-minecraft-minecoins-pack-330-coins-key-global|EUR|US",
+          "scope": "eneba-minecoins:US:EUR"
+        }
+      ],
+      "message_id": "1583563158298304643",
+      "purpose": "alert",
+      "replacement_ids": []
     }
   },
   "version": 1
