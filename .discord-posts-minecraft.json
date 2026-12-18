@@ -5665,6 +5665,20 @@
       ],
       "purpose": "alert",
       "replacement_ids": []
+    },
+    "1583561764887601364": {
+      "message_id": "1583561764887601364",
+      "channel_id": "1557423972633808996",
+      "webhook_id": "1561627676526247938",
+      "created_at": "2026-12-18T19:08:39.665Z",
+      "items": [
+        {
+          "key": "13604e58-cc1f-4da4-85de-b3d56a88ea63",
+          "scope": "minecraft:catalog"
+        }
+      ],
+      "purpose": "alert",
+      "replacement_ids": []
     }
   },
   "version": 1
