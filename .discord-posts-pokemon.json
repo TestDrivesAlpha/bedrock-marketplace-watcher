@@ -1,31 +1,5 @@
 {
   "messages": {
-    "1561536408827469826": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-19T00:28:11Z",
-      "items": [
-        {
-          "key": "pokemon-violet|DE|EUR|physical|used",
-          "scope": "deku/pokemon-violet/DE"
-        }
-      ],
-      "message_id": "1561536408827469826",
-      "purpose": "alert",
-      "replacement_ids": []
-    },
-    "1561609212172304405": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-19T05:17:29Z",
-      "items": [
-        {
-          "key": "pokemon-violet|DE|EUR|physical|used",
-          "scope": "deku/pokemon-violet/DE"
-        }
-      ],
-      "message_id": "1561609212172304405",
-      "purpose": "alert",
-      "replacement_ids": []
-    },
     "1561650245786407079": {
       "channel_id": "1561193740993822740",
       "created_at": "2026-10-19T08:00:32Z",
@@ -2044,6 +2018,19 @@
         }
       ],
       "message_id": "1583563237654401177",
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583620752731668662": {
+      "channel_id": "1561193740993822740",
+      "created_at": "2026-12-18T23:03:29Z",
+      "items": [
+        {
+          "key": "pokemon-violet|DE|EUR|physical|used",
+          "scope": "deku/pokemon-violet/DE"
+        }
+      ],
+      "message_id": "1583620752731668662",
       "purpose": "alert",
       "replacement_ids": []
     }
