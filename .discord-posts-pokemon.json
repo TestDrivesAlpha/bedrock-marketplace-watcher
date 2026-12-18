@@ -1,39 +1,5 @@
 {
   "messages": {
-    "1561337868876517448": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-18T11:19:16.195000Z",
-      "items": [
-        {
-          "key": "pokmon-sword-expansion-pass|DE|EUR|digital|new",
-          "scope": "deku/pokmon-sword-expansion-pass/DE"
-        },
-        {
-          "key": "pokmon-sword-expansion-pass|US|USD|digital|new",
-          "scope": "deku/pokmon-sword-expansion-pass/US"
-        }
-      ],
-      "message_id": "1561337868876517448",
-      "purpose": "overview",
-      "replacement_ids": []
-    },
-    "1561410388187422855": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-18T16:07:26.146000Z",
-      "items": [
-        {
-          "key": "pokemon-sword|US|USD|physical|used",
-          "scope": "deku/pokemon-sword/US"
-        },
-        {
-          "key": "pokemon-violet|DE|EUR|physical|used",
-          "scope": "deku/pokemon-violet/DE"
-        }
-      ],
-      "message_id": "1561410388187422855",
-      "purpose": "alert",
-      "replacement_ids": []
-    },
     "1561536408827469826": {
       "channel_id": "1561193740993822740",
       "created_at": "2026-10-19T00:28:11Z",
@@ -2067,6 +2033,19 @@
       "purpose": "overview",
       "replacement_ids": [],
       "webhook_id": "1561259263425511468"
+    },
+    "1583563237654401177": {
+      "channel_id": "1561193740993822740",
+      "created_at": "2026-12-18T19:14:56Z",
+      "items": [
+        {
+          "key": "pokemon-violet|DE|EUR|physical|used",
+          "scope": "deku/pokemon-violet/DE"
+        }
+      ],
+      "message_id": "1583563237654401177",
+      "purpose": "alert",
+      "replacement_ids": []
     }
   },
   "version": 1
