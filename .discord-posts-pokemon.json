@@ -1,55 +1,5 @@
 {
   "messages": {
-    "1561337862828597284": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-18T11:19:14.753000Z",
-      "items": [
-        {
-          "key": "pokemon-sword|DE|EUR|physical|used",
-          "scope": "deku/pokemon-sword/DE"
-        },
-        {
-          "key": "pokemon-sword|US|USD|digital|new",
-          "scope": "deku/pokemon-sword/US"
-        },
-        {
-          "key": "pokemon-sword|US|USD|physical|new",
-          "scope": "deku/pokemon-sword/US"
-        },
-        {
-          "key": "pokemon-sword|US|USD|physical|used",
-          "scope": "deku/pokemon-sword/US"
-        }
-      ],
-      "message_id": "1561337862828597284",
-      "purpose": "overview",
-      "replacement_ids": []
-    },
-    "1561337867068907569": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-18T11:19:15.764000Z",
-      "items": [
-        {
-          "key": "pokemon-violet|DE|EUR|physical|used",
-          "scope": "deku/pokemon-violet/DE"
-        },
-        {
-          "key": "pokemon-violet|US|USD|digital|new",
-          "scope": "deku/pokemon-violet/US"
-        },
-        {
-          "key": "pokemon-violet|US|USD|physical|new",
-          "scope": "deku/pokemon-violet/US"
-        },
-        {
-          "key": "pokemon-violet|US|USD|physical|used",
-          "scope": "deku/pokemon-violet/US"
-        }
-      ],
-      "message_id": "1561337867068907569",
-      "purpose": "overview",
-      "replacement_ids": []
-    },
     "1561337868876517448": {
       "channel_id": "1561193740993822740",
       "created_at": "2026-10-18T11:19:16.195000Z",
@@ -84,19 +34,6 @@
       "purpose": "alert",
       "replacement_ids": []
     },
-    "1561496931568717875": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-18T21:51:19Z",
-      "items": [
-        {
-          "key": "pokemon-sword|US|USD|physical|used",
-          "scope": "deku/pokemon-sword/US"
-        }
-      ],
-      "message_id": "1561496931568717875",
-      "purpose": "alert",
-      "replacement_ids": []
-    },
     "1561536408827469826": {
       "channel_id": "1561193740993822740",
       "created_at": "2026-10-19T00:28:11Z",
@@ -121,23 +58,6 @@
       ],
       "message_id": "1561609212172304405",
       "purpose": "alert",
-      "replacement_ids": []
-    },
-    "1561650244545024062": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-19T08:00:32Z",
-      "items": [
-        {
-          "key": "pokemon-sword|DE|EUR|digital|new",
-          "scope": "deku/pokemon-sword/DE"
-        },
-        {
-          "key": "pokemon-sword|DE|EUR|physical|new",
-          "scope": "deku/pokemon-sword/DE"
-        }
-      ],
-      "message_id": "1561650244545024062",
-      "purpose": "overview",
       "replacement_ids": []
     },
     "1561650245786407079": {
@@ -187,31 +107,6 @@
         }
       ],
       "message_id": "1561650247036313626",
-      "purpose": "overview",
-      "replacement_ids": []
-    },
-    "1561650248835924012": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-19T08:00:32Z",
-      "items": [
-        {
-          "key": "pokemon-violet|DE|EUR|physical|used",
-          "scope": "deku/pokemon-violet/DE"
-        },
-        {
-          "key": "pokemon-violet|US|USD|digital|new",
-          "scope": "deku/pokemon-violet/US"
-        },
-        {
-          "key": "pokemon-violet|US|USD|physical|new",
-          "scope": "deku/pokemon-violet/US"
-        },
-        {
-          "key": "pokemon-violet|US|USD|physical|used",
-          "scope": "deku/pokemon-violet/US"
-        }
-      ],
-      "message_id": "1561650248835924012",
       "purpose": "overview",
       "replacement_ids": []
     },
@@ -2141,6 +2036,37 @@
       "message_id": "1583380899716665436",
       "purpose": "alert",
       "replacement_ids": []
+    },
+    "1583489572443136002": {
+      "channel_id": "1561193740993822740",
+      "created_at": "2026-12-18T14:22:13Z",
+      "items": [
+        {
+          "key": "pokemon-sword|DE|EUR|physical|new",
+          "scope": "deku/pokemon-sword/DE"
+        },
+        {
+          "key": "pokemon-violet|DE|EUR|physical|used",
+          "scope": "deku/pokemon-violet/DE"
+        }
+      ],
+      "message_id": "1583489572443136002",
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583489599236481126": {
+      "channel_id": "1561193740993822740",
+      "created_at": "2026-12-18T14:22:14.106710Z",
+      "items": [
+        {
+          "key": "pokemon-sword|DE|EUR|digital|new",
+          "scope": "deku/pokemon-sword/DE"
+        }
+      ],
+      "message_id": "1583489599236481126",
+      "purpose": "overview",
+      "replacement_ids": [],
+      "webhook_id": "1561259263425511468"
     }
   },
   "version": 1
