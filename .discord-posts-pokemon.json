@@ -1,39 +1,5 @@
 {
   "messages": {
-    "1561336352665116715": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-18T11:13:14.702000Z",
-      "items": [
-        {
-          "key": "pokmon-sword-expansion-pass|DE|EUR|digital|new",
-          "scope": "deku/pokmon-sword-expansion-pass/DE"
-        },
-        {
-          "key": "pokmon-sword-expansion-pass|US|USD|digital|new",
-          "scope": "deku/pokmon-sword-expansion-pass/US"
-        }
-      ],
-      "message_id": "1561336352665116715",
-      "purpose": "overview",
-      "replacement_ids": []
-    },
-    "1561337861809242175": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-18T11:19:14.510000Z",
-      "items": [
-        {
-          "key": "pokemon-sword|DE|EUR|digital|new",
-          "scope": "deku/pokemon-sword/DE"
-        },
-        {
-          "key": "pokemon-sword|DE|EUR|physical|new",
-          "scope": "deku/pokemon-sword/DE"
-        }
-      ],
-      "message_id": "1561337861809242175",
-      "purpose": "overview",
-      "replacement_ids": []
-    },
     "1561337862828597284": {
       "channel_id": "1561193740993822740",
       "created_at": "2026-10-18T11:19:14.753000Z",
@@ -115,23 +81,6 @@
         }
       ],
       "message_id": "1561410388187422855",
-      "purpose": "alert",
-      "replacement_ids": []
-    },
-    "1561452326118752350": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-18T18:54:04Z",
-      "items": [
-        {
-          "key": "pokemon-sword|US|USD|physical|used",
-          "scope": "deku/pokemon-sword/US"
-        },
-        {
-          "key": "pokemon-violet|DE|EUR|physical|used",
-          "scope": "deku/pokemon-violet/DE"
-        }
-      ],
-      "message_id": "1561452326118752350",
       "purpose": "alert",
       "replacement_ids": []
     },
@@ -2177,6 +2126,19 @@
         }
       ],
       "message_id": "1583287451877769337",
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583380899716665436": {
+      "channel_id": "1561193740993822740",
+      "created_at": "2026-12-18T07:10:24Z",
+      "items": [
+        {
+          "key": "pokemon-violet|DE|EUR|physical|used",
+          "scope": "deku/pokemon-violet/DE"
+        }
+      ],
+      "message_id": "1583380899716665436",
       "purpose": "alert",
       "replacement_ids": []
     }
