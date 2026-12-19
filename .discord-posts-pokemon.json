@@ -1,47 +1,5 @@
 {
   "messages": {
-    "1561650247036313626": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-19T08:00:32Z",
-      "items": [
-        {
-          "key": "pokemon-violet-the-hidden-treasure-of-area-zero|DE|EUR|digital|new",
-          "scope": "deku/pokemon-violet-the-hidden-treasure-of-area-zero/DE"
-        },
-        {
-          "key": "pokemon-violet-the-hidden-treasure-of-area-zero|US|USD|digital|new",
-          "scope": "deku/pokemon-violet-the-hidden-treasure-of-area-zero/US"
-        },
-        {
-          "key": "pokemon-violet|DE|EUR|digital|new",
-          "scope": "deku/pokemon-violet/DE"
-        },
-        {
-          "key": "pokemon-violet|DE|EUR|physical|new",
-          "scope": "deku/pokemon-violet/DE"
-        }
-      ],
-      "message_id": "1561650247036313626",
-      "purpose": "overview",
-      "replacement_ids": []
-    },
-    "1561650249959735320": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-19T08:00:32Z",
-      "items": [
-        {
-          "key": "pokmon-sword-expansion-pass|DE|EUR|digital|new",
-          "scope": "deku/pokmon-sword-expansion-pass/DE"
-        },
-        {
-          "key": "pokmon-sword-expansion-pass|US|USD|digital|new",
-          "scope": "deku/pokmon-sword-expansion-pass/US"
-        }
-      ],
-      "message_id": "1561650249959735320",
-      "purpose": "overview",
-      "replacement_ids": []
-    },
     "1561699005778501683": {
       "channel_id": "1561193740993822740",
       "created_at": "2026-10-19T11:14:17Z",
@@ -52,19 +10,6 @@
         }
       ],
       "message_id": "1561699005778501683",
-      "purpose": "alert",
-      "replacement_ids": []
-    },
-    "1561797615832531078": {
-      "channel_id": "1561193740993822740",
-      "created_at": "2026-10-19T17:46:08Z",
-      "items": [
-        {
-          "key": "pokemon-violet|DE|EUR|physical|used",
-          "scope": "deku/pokemon-violet/DE"
-        }
-      ],
-      "message_id": "1561797615832531078",
       "purpose": "alert",
       "replacement_ids": []
     },
@@ -2032,6 +1977,63 @@
         }
       ],
       "message_id": "1583674733772411023",
+      "purpose": "overview",
+      "replacement_ids": [],
+      "webhook_id": "1561259263425511468"
+    },
+    "1583780343524360257": {
+      "channel_id": "1561193740993822740",
+      "created_at": "2026-12-19T09:37:38Z",
+      "items": [
+        {
+          "key": "pokemon-sword|DE|EUR|physical|new",
+          "scope": "deku/pokemon-sword/DE"
+        },
+        {
+          "key": "pokemon-violet|DE|EUR|physical|used",
+          "scope": "deku/pokemon-violet/DE"
+        }
+      ],
+      "message_id": "1583780343524360257",
+      "purpose": "alert",
+      "replacement_ids": []
+    },
+    "1583780346996981763": {
+      "channel_id": "1561193740993822740",
+      "created_at": "2026-12-19T09:37:39.363619Z",
+      "items": [
+        {
+          "key": "pokemon-violet-the-hidden-treasure-of-area-zero|DE|EUR|digital|new",
+          "scope": "deku/pokemon-violet-the-hidden-treasure-of-area-zero/DE"
+        },
+        {
+          "key": "pokemon-violet-the-hidden-treasure-of-area-zero|US|USD|digital|new",
+          "scope": "deku/pokemon-violet-the-hidden-treasure-of-area-zero/US"
+        },
+        {
+          "key": "pokemon-violet|DE|EUR|digital|new",
+          "scope": "deku/pokemon-violet/DE"
+        }
+      ],
+      "message_id": "1583780346996981763",
+      "purpose": "overview",
+      "replacement_ids": [],
+      "webhook_id": "1561259263425511468"
+    },
+    "1583780349647913032": {
+      "channel_id": "1561193740993822740",
+      "created_at": "2026-12-19T09:37:39.363619Z",
+      "items": [
+        {
+          "key": "pokmon-sword-expansion-pass|DE|EUR|digital|new",
+          "scope": "deku/pokmon-sword-expansion-pass/DE"
+        },
+        {
+          "key": "pokmon-sword-expansion-pass|US|USD|digital|new",
+          "scope": "deku/pokmon-sword-expansion-pass/US"
+        }
+      ],
+      "message_id": "1583780349647913032",
       "purpose": "overview",
       "replacement_ids": [],
       "webhook_id": "1561259263425511468"
