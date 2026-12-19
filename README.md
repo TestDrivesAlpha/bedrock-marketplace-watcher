@@ -113,14 +113,22 @@ own webhook secret. Optionally supply `expected_channel_id` to require a matchin
 Discord channel acknowledgement. Logs contain only the returned message/channel
 IDs on success. This test does not change price or notification history.
 
-To publish a channel's artwork, select its destination in the same test workflow
-and set `send_banner=true`. It checks the webhook's channel, saves the matching
-avatar, then sends one channel-header embed with the matching banner as a direct
-Discord PNG attachment and the purpose text. Direct attachment avoids the lower
-quality media-proxy path used for remote GitHub image URLs. Supply
-`expected_channel_id` to check the destination before any avatar change. The
-default `send_banner=false` keeps the compact routing test. Pin the artwork header
-in Discord after posting, then request a fresh price overview when needed.
+To publish a channel header, choose its destination in the same workflow and set
+`send_banner=true`. Use `expected_channel_id` to verify the channel before the
+avatar changes. The workflow saves the avatar and attaches both PNGs directly.
+Click the square in the header to zoom or download the original avatar. Click
+the landscape image to open the banner. The small round icon beside a message
+opens Discord's webhook card. Pin the header for quick access. The default
+`send_banner=false` keeps the compact routing test.
+
+The Bedrock originals stay in Discord. See [artwork sources](assets/README.md)
+for the source messages and verification details. All four workflows use
+`discord_media.py` to upload original supported store images with the alerts,
+including refreshed messages. The encoder reuses a file if multiple embeds
+reference it. If a store image cannot be fetched, is outside the approved
+hosts or exceeds the upload budget, the alert keeps the original store URL.
+Missing Bedrock product covers use a labelled avatar thumbnail when available.
+The Node watcher uses Python 3 for image uploads. GitHub Actions installs both.
 
 Run the offline tests from the repository root:
 
@@ -179,5 +187,5 @@ run can write only its disposable snapshot for that preview. Offline retention
 tests use mock Discord requests:
 
 ```sh
-python -B -m unittest -v test_discord_retention.py
+python -B -m unittest -v test_discord_retention.py test_discord_media.py
 ```

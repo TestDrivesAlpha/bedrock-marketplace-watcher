@@ -1,10 +1,11 @@
 import fs from "node:fs/promises";
+import { execFile } from "node:child_process";
 import { pathToFileURL } from "node:url";
 
 const API = process.env.CATALOG_API_URL || "http://127.0.0.1:3000";
 const STATE_FILE = process.env.WATCHER_STATE_FILE || "watcher-state.json";
 const OFFICIAL_ITEM_API = "https://net-secondary.web.minecraft-services.net/api/v1.0/en-us/marketplace/item/";
-const WATCHER_ARTWORK = "https://raw.githubusercontent.com/TestDrivesAlpha/bedrock-marketplace-watcher/main/assets/minecraft-sales-avatar.png";
+const WATCHER_ARTWORK = "attachment://minecraft-sales-avatar.png";
 const MINECOIN_IDS = new Set([
   "ecd19d3c-7635-402c-a185-eb11cb6c6946",
   "0113e233-7637-48e7-91b0-349fdc74713d",
@@ -187,7 +188,10 @@ function minecoinPrice(value) {
 
 function imageOf(images) {
   if (!Array.isArray(images)) return null;
-  const ordered = [...images].sort((a, b) => Number(/thumbnail/i.test(b?.Type ?? b?.type ?? b?.Tag ?? "")) - Number(/thumbnail/i.test(a?.Type ?? a?.type ?? a?.Tag ?? "")));
+  // Prefer the largest cover variant, without substituting unrelated store screenshots.
+  const cover = (v) => /thumbnail|cover|keyart/i.test(v?.Type ?? v?.type ?? v?.Tag ?? "");
+  const area = (v) => Number(v?.Width ?? v?.width) * Number(v?.Height ?? v?.height) || 0;
+  const ordered = [...images].sort((a, b) => Number(cover(b)) - Number(cover(a)) || area(b) - area(a));
   for (const image of ordered) {
     const url = safeHttps(typeof image === "string" ? image : image?.Url ?? image?.url);
     if (url) return url;
@@ -337,13 +341,50 @@ export function discordPayload(batch) {
   };
 }
 
-export async function postDiscord(webhook, payload, { fetchFn = fetch, wait = sleep } = {}) {
+export async function discordBody(payload, webhook) {
+  // The workflows already install Python for retention. Encode once, even when Discord retries.
+  const json = JSON.stringify(payload);
+  if (payload.embeds?.some((e) => e.image?.url || e.thumbnail?.url)) {
+    const directory = import.meta.url.startsWith("file:") ? new URL(".", import.meta.url) : process.cwd();
+    const encoded = await new Promise((resolve) => {
+      const child = execFile(process.platform === "win32" ? "python" : "python3",
+        ["-B", "discord_media.py"], {
+          cwd: directory,
+          env: { ...process.env, DISCORD_WEBHOOK_URL: webhook },
+          encoding: "buffer", timeout: 55_000, maxBuffer: 10_000_000,
+        }, (error, stdout) => resolve(error ? null : stdout));
+      child.stdin.on("error", () => resolve(null));
+      child.stdin.end(json);
+    });
+    const end = encoded?.indexOf(10) ?? -1;
+    if (end > 0 && end < 120) {
+      const type = encoded.subarray(0, end).toString("ascii");
+      if (type === "application/json" || /^multipart\/form-data; boundary=Watcher[a-f0-9]{32}$/.test(type)) {
+        return { headers: { "Content-Type": type }, body: encoded.subarray(end + 1) };
+      }
+    }
+    // If the local helper is unavailable, keep store links and omit unresolved artwork.
+    console.warn("Image helper unavailable. Sending this alert with original store links.");
+    const plain = structuredClone(payload);
+    for (const embed of plain.embeds) {
+      if (embed.thumbnail?.url === WATCHER_ARTWORK) {
+        delete embed.thumbnail;
+        if (embed.footer?.text) embed.footer.text = embed.footer.text.replace(/^Watcher artwork; /, "");
+      }
+    }
+    return { headers: { "Content-Type": "application/json" }, body: JSON.stringify(plain) };
+  }
+  return { headers: { "Content-Type": "application/json" }, body: json };
+}
+
+export async function postDiscord(webhook, payload, { fetchFn = fetch, wait = sleep, encode = discordBody } = {}) {
   const url = new URL(webhook);
   url.searchParams.set("wait", "true");
+  const encoded = await encode(payload, webhook);
   for (let attempt = 0; attempt < 5; attempt++) {
     let response;
     try {
-      response = await request(url.href, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) }, fetchFn);
+      response = await request(url.href, { method: "POST", ...encoded }, fetchFn);
     } catch {
       // No acknowledgement: leave this batch pending for the next run.
       throw new Error("Discord delivery was not acknowledged; this batch remains pending.");

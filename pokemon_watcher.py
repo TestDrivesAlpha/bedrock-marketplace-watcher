@@ -19,6 +19,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
+from discord_media import alert_body
+
 from discord_retention import record_message, write_snapshot
 
 ITEMS = {
@@ -516,9 +518,10 @@ def make_batches(events, account_country="", coverage="", content="Pokémon pric
 def send_discord(webhook, payload):
     parts = urlsplit(webhook)
     query = [(k, v) for k, v in parse_qsl(parts.query) if k != "wait"] + [("wait", "true")]
+    content_type, data = alert_body(payload, webhook)
     request = Request(urlunsplit(parts._replace(query=urlencode(query))),
-        data=json.dumps(payload).encode("utf-8"), method="POST",
-        headers={"Content-Type": "application/json", "User-Agent": USER_AGENT})
+        data=data, method="POST",
+        headers={"Content-Type": content_type, "User-Agent": USER_AGENT})
     try:
         with urlopen(request, timeout=30) as response:
             ack = json.loads(response.read(1_000_000))

@@ -15,6 +15,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
+from discord_media import alert_body
+
 from discord_retention import record_message, write_snapshot
 
 UA = "EnebaDealsWatcher/1.0 (+https://github.com/TestDrivesAlpha/bedrock-marketplace-watcher)"
@@ -160,7 +162,7 @@ def campaigns_from_html(html, country="ID", now=None):
         title = node.get("text")
         if not title:
             raise SourceError("featured campaign has no title")
-        item = {"title": title, "url": url, "image": safe_url(field(node, "resizedImageUrl")), "terms": None, "source_country": storefront}
+        item = {"title": title, "url": url, "image": safe_url(field(node, "imageUrl")) or safe_url(field(node, "resizedImageUrl")), "terms": None, "source_country": storefront}
         if path == "/sales/gametoberfest-sale":
             if (now or utc_now()) >= datetime.fromisoformat(FEST_TERMS["end"]):
                 continue
@@ -445,8 +447,9 @@ def post_discord(webhook, message, opener=urlopen, sleeper=time.sleep):
     query = dict(parse_qsl(parsed.query))
     query["wait"] = "true"
     url = urlunsplit((parsed.scheme, parsed.netloc, parsed.path, urlencode(query), parsed.fragment))
+    content_type, data = alert_body(message, webhook)
     for attempt in range(5):
-        request = Request(url, data=json.dumps(message).encode(), headers={"Content-Type": "application/json", "User-Agent": UA}, method="POST")
+        request = Request(url, data=data, headers={"Content-Type": content_type, "User-Agent": UA}, method="POST")
         try:
             with opener(request, timeout=30) as response:
                 acknowledgment = json.load(response)

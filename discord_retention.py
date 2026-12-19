@@ -17,6 +17,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
+from discord_media import alert_body
+
 VERSION = 1
 DEFAULT_RETENTION_DAYS = 60
 MAX_EMBED_CHARS = 5500
@@ -194,10 +196,10 @@ def _webhook(value):
 
 
 def _request(method, url, payload=None):
-    data = json.dumps(payload, ensure_ascii=False).encode("utf-8") if payload is not None else None
     headers = {"User-Agent": "GameDealWatcher-Retention/1.0"}
-    if data is not None:
-        headers["Content-Type"] = "application/json"
+    data = None
+    if payload is not None:
+        headers["Content-Type"], data = alert_body(payload, url)
     request = Request(url, data=data, headers=headers, method=method)
     try:
         with urlopen(request, timeout=30) as response:

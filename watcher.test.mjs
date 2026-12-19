@@ -75,7 +75,7 @@ test("missing product artwork uses a labeled watcher thumbnail in alerts and ref
   const current = await plan(data, blank(), { metadata: async () => ({ ...official, image: null }) });
   const embed = current.units[0].embed;
   assert.equal(Object.hasOwn(embed, "image"), false);
-  assert.equal(embed.thumbnail.url, "https://raw.githubusercontent.com/TestDrivesAlpha/bedrock-marketplace-watcher/main/assets/minecraft-sales-avatar.png");
+  assert.equal(embed.thumbnail.url, "attachment://minecraft-sales-avatar.png");
   assert.match(embed.footer.text, /Watcher artwork; product image unavailable/);
   assert.equal(embed.title, "Skeleton Party");
   assert.equal(embed.url, PRODUCT_URL);
@@ -186,10 +186,13 @@ test("Discord 429 honors retry_after, requests acknowledgment and prevents unver
   const result = await plan();
   const message = watcher.discordPayload(result.units);
   assert.deepEqual(message.allowed_mentions, { parse: [] });
-  const waits = [], seen = [];
+  const waits = [], seen = [], uploads = [];
+  let encodes = 0;
   await watcher.postDiscord("https://discord.example/webhook?thread_id=123", message, {
     wait: async (ms) => waits.push(ms),
-    fetchFn: async (url) => {
+    encode: async () => { encodes++; return { body: Buffer.from("unchanged PNG bytes") }; },
+    fetchFn: async (url, options) => {
+      uploads.push(options.body);
       seen.push(url);
       return seen.length === 1
         ? new Response(JSON.stringify({ retry_after: 0.5 }), { status: 429 })
@@ -198,6 +201,8 @@ test("Discord 429 honors retry_after, requests acknowledgment and prevents unver
   });
   assert.deepEqual(waits, [500]);
   assert.equal(seen.length, 2);
+  assert.equal(encodes, 1);
+  assert.equal(uploads[0], uploads[1]);
   assert.equal(new URL(seen[1]).searchParams.get("wait"), "true");
   assert.equal(new URL(seen[1]).searchParams.get("thread_id"), "123");
 });
@@ -305,4 +310,24 @@ test("corrupt history fails instead of silently resending every promotion", asyn
     await assert.rejects(watcher.readState(stateFile));
     assert.deepEqual(await watcher.readState(path.join(temporary, "missing.json")), blank());
   } finally { await fs.rm(temporary, { recursive: true, force: true }); }
+});
+
+test("the largest available cover wins over smaller variants and unrelated screenshots", () => {
+  const url = "https://example.com/large.png";
+  const item = { images: [
+    { Type: "Thumbnail", Url: IMAGE, Width: 300, Height: 220 },
+    { Type: "Screenshot", Url: "https://example.com/screen.png", Width: 3800, Height: 2160 },
+    { Type: "Thumbnail", Url: url, Width: 1500, Height: 1100 },
+  ] };
+  assert.equal(watcher.getItemInfo(item).image, url);
+});
+
+test("the shared image encoder passes bytes intact through Node without network access", async () => {
+  const image = "https://raw.githubusercontent.com/TestDrivesAlpha/bedrock-marketplace-watcher/main/assets/eneba-avatar.png";
+  const payload = { embeds: [{ thumbnail: { url: image } }] };
+  const result = await watcher.discordBody(payload, "https://discord.invalid/");
+  assert.match(result.headers["Content-Type"], /^multipart\/form-data/);
+  assert.ok(result.body.includes(await fs.readFile(new URL("./assets/eneba-avatar.png", import.meta.url))));
+  assert.ok(result.body.includes("attachment://art-0.png"));
+  assert.equal(payload.embeds[0].thumbnail.url, image);
 });

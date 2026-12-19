@@ -9,6 +9,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
+from discord_media import alert_body
+
 from discord_retention import record_message, write_snapshot
 
 STORE_URL = "https://store.steampowered.com/specials/"
@@ -116,8 +118,9 @@ def send_discord(webhook, payload):
     query = [(key, value) for key, value in parse_qsl(parts.query) if key != "wait"]
     query.append(("wait", "true"))
     url = urlunsplit(parts._replace(query=urlencode(query)))
-    request = Request(url, data=json.dumps(payload).encode("utf-8"), method="POST",
-                      headers={"Content-Type": "application/json",
+    content_type, data = alert_body(payload, webhook)
+    request = Request(url, data=data, method="POST",
+                      headers={"Content-Type": content_type,
                                "User-Agent": "Steam-Sale-Watcher/2.0"})
     try:
         with urlopen(request, timeout=30) as response:

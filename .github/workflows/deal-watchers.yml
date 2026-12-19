@@ -79,7 +79,7 @@ jobs:
         env:
           DISCORD_RETENTION_FILE: ""
           DISCORD_RETENTION_SNAPSHOT: ""
-        run: python -B -m unittest -v test_discord_retention.py
+        run: python -B -m unittest -v test_discord_retention.py test_discord_media.py
 
       - name: Check current offers
         id: offers
